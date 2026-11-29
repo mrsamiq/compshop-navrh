@@ -374,7 +374,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 
 @media (hover: hover) {
     .vyhody li:hover::before { transform: scale(1.03); }
-    .subory a:hover { background: #fff; box-shadow: 0 6px 18px rgba(45, 66, 85, 0.1); }
 }
 
 .vyhody strong {
@@ -667,12 +666,10 @@ main::after {
     align-items: center;
     gap: 14px;
     padding: 16px 18px;
-    border-radius: 16px;
     font-size: 16px;
     line-height: 22px;
     font-weight: 600;
     text-decoration: none;
-    transition: background-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .subory a > span { flex: 1; }
@@ -1285,7 +1282,7 @@ html.cookie-otvorene .na-vrch { display: none; }
     .na-vrch { transition: none; }
     .dlazdica { transition: none; }
     .dlazdica:hover { transform: none; }
-    .vyhody li::before, .subory a, .otazka summary::after { transition: none; }
+    .vyhody li::before, .otazka summary::after { transition: none; }
     .otazka[open] p { animation: none; }
     .vyhody li:hover::before { transform: none; }
     .menu-had, .menu-had path { transition: none; }
