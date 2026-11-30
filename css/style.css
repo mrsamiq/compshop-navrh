@@ -871,7 +871,7 @@ a.od-cena-suma:hover { text-decoration: underline; }
     fill: #7AA736;
 }
 
-.sekcia .bok-karta h3 { font-size: 18px; line-height: 24px; font-weight: 700; }
+.sekcia .bok-karta h3 { font-size: 24px; line-height: 30px; font-weight: 700; }
 
 .bok-telefon {
     display: block;
