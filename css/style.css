@@ -13,8 +13,6 @@
     --tmava: #2C2A29;
     --zelena-tmava: #6F9632;
     --tint-zelena: #F1F7E8;
-    --tint-ruzova: #F9E5F5;
-    --tint-modra: #DDF3FB;
     --wrap: 1200px;
 }
 
@@ -396,13 +394,19 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     width: 46px;
     height: 46px;
     border-radius: 14px;
-    background: var(--tint-zelena);
+    --ikona-rgb: 111, 150, 50;
     color: var(--zelena-tmava);
 }
 
+.vyhoda-ikona, .otazka-ikona, .onas-znak {
+    border: 1px solid rgba(var(--ikona-rgb), 0.35);
+    background: linear-gradient(135deg, rgba(var(--ikona-rgb), 0.2), rgba(var(--ikona-rgb), 0.08)) #fff;
+    box-shadow: 0 3px 6px -3px rgba(var(--ikona-rgb), 0.4);
+}
+
 .vyhoda-ikona .ikona { width: 22px; height: 22px; }
-#internet .vyhoda-ikona { background: var(--tint-ruzova); color: var(--cyan); }
-#televizia .vyhoda-ikona { background: var(--tint-modra); color: #0090BE; }
+#internet .vyhoda-ikona { --ikona-rgb: 195, 0, 158; color: var(--cyan); }
+#televizia .vyhoda-ikona { --ikona-rgb: 0, 144, 190; color: #0090BE; }
 #televizia .vyhody a { color: #0090BE; }
 
 .sekcia { padding: 96px 0; }
@@ -612,14 +616,14 @@ main::after {
     height: 40px;
     margin: -8px 0;
     border-radius: 12px;
-    background: var(--tint-ruzova);
+    --ikona-rgb: 195, 0, 158;
     color: var(--cyan);
 }
 
 .otazka-ikona .ikona { width: 20px; height: 20px; }
-.otazka:nth-child(4n+2) .otazka-ikona { background: var(--tint-modra); color: #0090BE; }
-.otazka:nth-child(4n+3) .otazka-ikona { background: var(--tint-zelena); color: var(--zelena-tmava); }
-.otazka:nth-child(4n) .otazka-ikona { background: #E9ECF4; color: var(--blue-dark); }
+.otazka:nth-child(4n+2) .otazka-ikona { --ikona-rgb: 0, 144, 190; color: #0090BE; }
+.otazka:nth-child(4n+3) .otazka-ikona { --ikona-rgb: 111, 150, 50; color: var(--zelena-tmava); }
+.otazka:nth-child(4n) .otazka-ikona { --ikona-rgb: 33, 60, 146; color: var(--blue-dark); }
 
 .otazka summary::after {
     content: '';
@@ -823,11 +827,11 @@ a.od-cena-suma:hover { text-decoration: underline; }
 .podstranka-text p { margin: 0 0 14px; max-width: 720px; font-size: 17px; line-height: 28px; }
 .podstranka-text a { color: var(--zelena); font-weight: 600; }
 .sekcia .podstranka-text .onas-nadpis { display: flex; align-items: center; gap: 14px; }
-.onas-znak { display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 12px; background: var(--tint-ruzova); color: var(--cyan); }
+.onas-znak { display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 12px; --ikona-rgb: 195, 0, 158; color: var(--cyan); }
 .onas-znak .ikona { width: 20px; height: 20px; }
-.onas-nadpis:nth-of-type(2) .onas-znak { background: var(--tint-modra); color: #0090BE; }
-.onas-nadpis:nth-of-type(3) .onas-znak { background: var(--tint-zelena); color: var(--zelena-tmava); }
-.onas-nadpis:nth-of-type(4) .onas-znak { background: #E9ECF4; color: var(--blue-dark); }
+.onas-nadpis:nth-of-type(2) .onas-znak { --ikona-rgb: 0, 144, 190; color: #0090BE; }
+.onas-nadpis:nth-of-type(3) .onas-znak { --ikona-rgb: 111, 150, 50; color: var(--zelena-tmava); }
+.onas-nadpis:nth-of-type(4) .onas-znak { --ikona-rgb: 33, 60, 146; color: var(--blue-dark); }
 
 .poznamka {
     max-width: 720px;
