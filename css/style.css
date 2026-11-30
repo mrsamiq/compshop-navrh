@@ -960,6 +960,9 @@ a.od-cena-suma:hover { text-decoration: underline; }
 }
 
 
+.linky { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 20px; }
+.linky .kontakt-linka { justify-content: flex-start; }
+.linky .kontakt-telefon { font-size: clamp(26px, 2.2vw, 32px); }
 .predajne { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-top: 20px; }
 .predajne .kontakt-pobocka { gap: 12px; padding: 28px; }
 
