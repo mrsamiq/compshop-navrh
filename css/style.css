@@ -927,16 +927,16 @@ a.od-cena-suma:hover { text-decoration: underline; }
     padding: 0;
     border: 0;
     border-radius: 12px;
-    background: var(--tint-zelena);
+    background: none;
     color: var(--zelena);
     cursor: pointer;
-    transition: background 0.2s, color 0.2s;
+    transition: color 0.2s;
 }
 
-.kopirovat:hover { background: var(--zelena); color: #fff; }
+.kopirovat:hover { color: var(--zelena-tmava); }
 .kopirovat .ikona { width: 18px; height: 18px; }
 .kopirovat .ikona-hotovo { display: none; }
-.kopirovat.je-skopirovane { background: var(--zelena); color: #fff; }
+.kopirovat.je-skopirovane { color: var(--zelena-tmava); }
 .kopirovat.je-skopirovane .ikona-kopia { display: none; }
 .kopirovat.je-skopirovane .ikona-hotovo { display: block; }
 
