@@ -110,6 +110,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 }
 
 @media (max-width: 900px) {
+    .horny-riadok .wrap { justify-content: center; }
     .horny-riadok .hr-vpravo, .horny-riadok .hr-vpravo ~ a { display: none; }
 }
 
