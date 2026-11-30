@@ -99,9 +99,19 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .horny-riadok a:hover { color: var(--zelena-tmava); }
 .horny-riadok .wrap > a + a::before { content: ""; width: 6px; height: 6px; margin: 0 16px; border-radius: 50%; background: var(--zelena); }
 .horny-riadok .wrap > .hr-vpravo::before { display: none; }
-.hr-callcentrum { font-weight: 700; }
+.hr-telefon b { font-weight: 700; }
+.hr-mesto { margin-right: 6px; color: var(--muted); }
 .horny-riadok .ikona { flex: none; width: 18px; height: 18px; margin-right: 8px; color: var(--zelena); }
 .hr-vpravo { margin-left: auto; }
+
+@media (max-width: 1180px) {
+    .horny-riadok .hr-mail { display: none; }
+    .horny-riadok .wrap > .hr-mail + .hr-telefon::before { display: none; }
+}
+
+@media (max-width: 900px) {
+    .horny-riadok .hr-vpravo, .horny-riadok .hr-vpravo ~ a { display: none; }
+}
 
 .hlavicka {
     position: sticky;
@@ -1101,9 +1111,13 @@ a.od-cena-suma:hover { text-decoration: underline; }
 }
 
 @media (max-width: 760px) {
-    .horny-riadok .hr-mail { display: none; }
-    .horny-riadok .wrap > .hr-callcentrum::before { display: none; }
     .horny-riadok .ikona { width: 16px; height: 16px; margin-right: 7px; }
+    .horny-riadok .hr-telefon { display: grid; grid-template-columns: auto auto; column-gap: 7px; align-items: center; }
+    .horny-riadok .hr-telefon .ikona { grid-row: 1 / 3; margin: 0; }
+    .hr-mesto { margin: 0; font-size: 11px; line-height: 13px; }
+    .hr-telefon b { font-size: 14px; line-height: 17px; }
+    .horny-riadok .wrap > .hr-telefon + .hr-telefon::before { display: none; }
+    .hr-telefon + .hr-telefon { margin-left: 22px; padding-left: 22px; border-left: 1px solid var(--border); }
 }
 
 @media (max-width: 600px) {
