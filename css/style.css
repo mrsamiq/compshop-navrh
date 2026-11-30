@@ -731,7 +731,7 @@ main::after {
 .kontakt-sms .ikona { width: 24px; height: 24px; }
 .kontakt-sms a { display: block; font-size: 22px; line-height: 28px; font-weight: 800; color: #fff; text-decoration: none; }
 .kontakt-sms span { font-size: 14px; line-height: 20px; }
-.kontakt-linka .btn { align-self: flex-start; margin-top: 18px; padding: 12px 22px; font-size: 16px; background: #fff; color: var(--zelena-tmava); }
+.kontakt-linka .btn { align-self: stretch; margin-top: 18px; padding: 12px 22px; font-size: 16px; background: #fff; color: var(--zelena-tmava); }
 .kontakt-linka .btn:hover { background: var(--tint-zelena); }
 
 .kontakt-pobocka {
