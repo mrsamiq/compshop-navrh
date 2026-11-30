@@ -76,7 +76,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 
 .horny-riadok {
     background: var(--gray);
-    border-bottom: 1px solid var(--border);
     font-size: 15px;
     line-height: 22px;
 }
@@ -84,7 +83,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .horny-riadok .wrap {
     display: flex;
     align-items: center;
-    height: 50px;
+    height: 40px;
 }
 
 .horny-riadok a {
