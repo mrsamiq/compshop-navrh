@@ -79,8 +79,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .horny-riadok {
     background: var(--gray);
     border-bottom: 1px solid var(--border);
-    font-size: 17px;
-    line-height: 24px;
+    font-size: 15px;
+    line-height: 22px;
 }
 
 .horny-riadok .wrap {
@@ -101,13 +101,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .horny-riadok .wrap > .hr-vpravo::before { display: none; }
 .hr-telefon b { font-weight: 700; }
 .hr-mesto { margin-right: 6px; color: var(--muted); }
-.horny-riadok .ikona { flex: none; width: 18px; height: 18px; margin-right: 8px; color: var(--zelena); }
+.horny-riadok .ikona { flex: none; width: 16px; height: 16px; margin-right: 7px; color: var(--zelena); }
 .hr-vpravo { margin-left: auto; }
-
-@media (max-width: 1180px) {
-    .horny-riadok .hr-mail { display: none; }
-    .horny-riadok .wrap > .hr-mail + .hr-telefon::before { display: none; }
-}
 
 @media (max-width: 900px) {
     .horny-riadok .wrap { justify-content: center; }
@@ -145,7 +140,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     align-items: center;
     gap: 30px;
     margin-left: auto;
-    font-size: 18px;
+    font-size: 16px;
     font-weight: 400;
 }
 
@@ -185,7 +180,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .btn-ruzove:hover { background: #A60086; }
 .btn-modre { background: var(--blue); color: #fff; }
 .btn-modre:hover { background: #0090BE; }
-.menu .btn-zelene { padding: 11px 22px; border: 1.5px solid var(--base); background: #fff; color: var(--base); font-size: 17px; font-weight: 600; }
+.menu .btn-zelene { padding: 10px 20px; border: 1.5px solid var(--base); background: #fff; color: var(--base); font-size: 15px; font-weight: 600; }
 .menu .btn-zelene:hover { border-color: var(--zelena); background: #fff; color: var(--zelena-tmava); }
 
 .menu-skupina { position: relative; }
@@ -1084,7 +1079,7 @@ a.prenos-hodnota:hover { text-decoration: underline; }
         background: #fff;
         border-bottom: 1px solid var(--border);
         box-shadow: 0 16px 30px rgba(45, 66, 85, 0.08);
-        font-size: 17px;
+        font-size: 16px;
     }
     .menu.je-otvorene { visibility: visible; clip-path: inset(0 0 -60px 0); transition: clip-path 0.35s ease; }
     .menu > * { transition: opacity 0.3s ease, transform 0.35s ease; }
@@ -1106,7 +1101,6 @@ a.prenos-hodnota:hover { text-decoration: underline; }
 }
 
 @media (max-width: 760px) {
-    .horny-riadok .ikona { width: 16px; height: 16px; margin-right: 7px; }
     .horny-riadok .hr-telefon { display: grid; grid-template-columns: auto auto; column-gap: 7px; align-items: center; }
     .horny-riadok .hr-telefon .ikona { grid-row: 1 / 3; margin: 0; }
     .hr-mesto { margin: 0; font-size: 11px; line-height: 13px; }
