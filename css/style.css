@@ -994,8 +994,8 @@ a.prenos-hodnota:hover { text-decoration: underline; }
 .prenos-kluc .ikona { width: 18px; height: 18px; }
 
 .paticka {
-    background: #1F2E3B;
-    color: rgba(255, 255, 255, 0.82);
+    background: linear-gradient(180deg, #394A5A 0%, #2A3B45 100%);
+    color: #CBDBEA;
     font-size: 15px;
     line-height: 22px;
 }
@@ -1029,7 +1029,7 @@ a.prenos-hodnota:hover { text-decoration: underline; }
     padding-top: 20px;
     padding-bottom: 96px;
     font-size: 14px;
-    color: rgba(255, 255, 255, 0.6);
+    color: rgba(203, 219, 234, 0.75);
 }
 
 .paticka-spodok::before {
@@ -1038,7 +1038,7 @@ a.prenos-hodnota:hover { text-decoration: underline; }
     top: 0;
     left: 24px;
     right: 24px;
-    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    border-top: 1px solid #36444F;
 }
 
 @media (max-width: 1360px) {
