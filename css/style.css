@@ -697,7 +697,7 @@ main::after {
     color: #fff;
 }
 
-.sekcia .kontakt-linka h2, .sekcia .kontakt-linka h3 { margin: 0 0 6px; font-size: 17px; line-height: 24px; color: #fff; opacity: 0.9; }
+.sekcia .kontakt-linka h2, .sekcia .kontakt-linka h3 { margin: 0 0 8px; font-size: 21px; line-height: 26px; color: #fff; }
 
 .kontakt-telefon {
     display: block;
