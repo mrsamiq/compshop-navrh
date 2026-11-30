@@ -831,7 +831,11 @@ a.od-cena-suma:hover { text-decoration: underline; }
 .onas-znak .ikona { width: 20px; height: 20px; }
 .onas-nadpis:nth-of-type(2) .onas-znak { --ikona-rgb: 0, 144, 190; color: #0090BE; }
 .onas-nadpis:nth-of-type(3) .onas-znak { --ikona-rgb: 111, 150, 50; color: var(--zelena-tmava); }
-.onas-nadpis:nth-of-type(4) .onas-znak { --ikona-rgb: 33, 60, 146; color: var(--blue-dark); }
+.onas-nadpis:nth-of-type(4) .onas-znak {
+    border-color: transparent;
+    background: linear-gradient(135deg, rgba(195, 0, 158, 0.14), rgba(0, 169, 224, 0.12), rgba(122, 184, 0, 0.14)) padding-box, linear-gradient(#fff, #fff) padding-box, linear-gradient(135deg, rgba(195, 0, 158, 0.45), rgba(0, 169, 224, 0.45), rgba(122, 184, 0, 0.45)) border-box;
+    box-shadow: none;
+}
 
 .poznamka {
     max-width: 720px;
