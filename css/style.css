@@ -960,12 +960,19 @@ a.od-cena-suma:hover { text-decoration: underline; }
 .kopirovat-vsetko { margin-top: 18px; padding: 12px 22px; font-size: 16px; }
 .kopirovat-vsetko .ikona { width: 18px; height: 18px; }
 
+.oddel, .panel {
+    overflow: hidden;
+    border: 1px solid #EDEDF3;
+    border-radius: 28px;
+    background: #fff;
+    box-shadow: 0 1px 2px rgba(45, 66, 85, 0.06), 0 10px 24px -8px rgba(45, 66, 85, 0.12);
+}
+
 .oddel + .oddel { margin-top: 20px; }
 
 .sekcia .oddel-hlava {
     margin: 0;
     padding: 12px 24px;
-    border-radius: 16px 16px 0 0;
     background: var(--zelena);
     color: #fff;
     font-size: 15px;
@@ -978,12 +985,10 @@ a.od-cena-suma:hover { text-decoration: underline; }
     margin: 0;
     padding: 0;
     list-style: none;
-    border-radius: 0 0 16px 16px;
-    background: var(--gray);
 }
 
 .oddel-zoznam > li { display: grid; grid-template-columns: 1.5fr 1fr; gap: 6px 24px; padding: 20px 24px; }
-.oddel-zoznam > li + li { border-top: 1px solid #E2E2EC; }
+.oddel-zoznam > li + li { border-top: 1px solid var(--border); }
 .sekcia .oddel-tema { margin: 0; font-size: 17px; line-height: 24px; font-weight: 800; }
 .oddel-opis { margin: 2px 0 0; font-size: 14px; line-height: 20px; color: var(--muted); }
 .oddel-stlpec { display: flex; flex-direction: column; align-items: flex-start; font-size: 15px; line-height: 24px; }
@@ -992,17 +997,16 @@ a.od-cena-suma:hover { text-decoration: underline; }
 .oddel-mail { color: var(--zelena); font-weight: 600; }
 .oddel-tel:hover, .oddel-mail:hover { text-decoration: underline; }
 .predajne { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-top: 20px; }
-.predajne .kontakt-pobocka { gap: 12px; padding: 28px; border: 0; border-radius: 24px; background: var(--gray); box-shadow: none; }
-.predajne .kontakt-spojenie, .predajne .kontakt-obce { border-top-color: #E2E2EC; }
+.predajne .kontakt-pobocka { gap: 12px; padding: 28px; }
 
-.panel { margin-top: 20px; padding: 28px; border-radius: 24px; background: var(--gray); }
+.panel { margin-top: 20px; padding: 28px; }
 .sekcia .panel h3 { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; font-size: 18px; line-height: 24px; }
 .panel h3 .ikona { width: 20px; height: 20px; color: var(--zelena); }
 .podstranka-bok > .panel:first-child { margin-top: 0; }
 
 .panel-udaje { margin: 0; font-size: 15px; line-height: 22px; }
 .panel-udaje div { display: flex; align-items: center; gap: 10px; padding: 6px 0; }
-.panel-udaje div + div { border-top: 1px solid #E2E2EC; }
+.panel-udaje div + div { border-top: 1px solid var(--border); }
 .panel-udaje dt { flex: none; min-width: 62px; color: var(--muted); }
 .panel-udaje dd { display: flex; align-items: center; justify-content: flex-end; gap: 8px; flex: 1; margin: 0; font-weight: 700; text-align: right; }
 .panel-udaje dd span { overflow-wrap: anywhere; }
@@ -1286,6 +1290,7 @@ html.cookie-otvorene .na-vrch { display: none; }
     .sekcia .oddel-hlava { padding: 12px 18px; }
     .oddel-zoznam > li { padding: 16px 18px; }
     .oddel-tel, .oddel-mail { padding: 8px 0; }
+    .oddel { border-radius: 22px; }
     .panel { padding: 22px 20px; border-radius: 22px; }
     .predajne .kontakt-pobocka { padding: 22px 20px; border-radius: 22px; }
     .cookie { left: 16px; right: 16px; bottom: 88px; width: auto; }
