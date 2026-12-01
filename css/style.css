@@ -14,6 +14,7 @@
     --zelena-tmava: #6F9632;
     --tint-zelena: #F1F7E8;
     --wrap: 1200px;
+    --pismo-nadpisy: 'flexoblack', 'Figtree', system-ui, sans-serif;
 }
 
 @font-face {
@@ -34,6 +35,14 @@
     unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
+@font-face {
+    font-family: 'flexoblack';
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url("../fonts/Flexo-Black.woff2") format("woff2");
+}
+
 * { box-sizing: border-box; }
 
 html { scroll-behavior: smooth; scroll-padding-top: 100px; }
@@ -50,7 +59,7 @@ body {
 
 a { color: inherit; }
 
-h1, h2, h3 { margin: 0; }
+h1, h2, h3 { margin: 0; font-family: var(--pismo-nadpisy); }
 
 a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
     outline: 3px solid var(--blue);
@@ -152,7 +161,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     padding: 15px 30px;
     border: 0;
     border-radius: 100px;
-    font-family: inherit;
+    font-family: var(--pismo-nadpisy);
     font-size: 17px;
     line-height: 24px;
     font-weight: 700;
@@ -295,6 +304,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     position: relative;
     z-index: 1;
     display: block;
+    font-family: var(--pismo-nadpisy);
     font-size: 30px;
     line-height: 1.12;
     font-weight: 800;
@@ -316,6 +326,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     padding: 11px 20px;
     border-radius: 100px;
     background: #fff;
+    font-family: var(--pismo-nadpisy);
     font-size: 16px;
     line-height: 22px;
     font-weight: 700;
@@ -440,6 +451,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     border-radius: 100px;
     background: none;
     font: inherit;
+    font-family: var(--pismo-nadpisy);
     font-size: 15px;
     line-height: 22px;
     font-weight: 700;
@@ -469,7 +481,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .obce a:hover, .obce a.je-zvyraznena { background: var(--zelena); color: #fff; }
 
 .mapa { display: block; width: 100%; height: auto; }
-.mapa text { font-family: inherit; }
+.mapa text { font-family: var(--pismo-nadpisy); }
 .mapa-krajina { fill: #fff; }
 .mapa-kraje { fill: none; stroke: #D3DBE4; stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; transition: opacity 0.4s; }
 .mapa.je-priblizena .mapa-kraje { opacity: 0; }
@@ -700,6 +712,7 @@ main::after {
 
 .kontakt-telefon {
     display: block;
+    font-family: var(--pismo-nadpisy);
     font-size: clamp(34px, 3.2vw, 44px);
     line-height: 1.1;
     font-weight: 800;
@@ -712,7 +725,7 @@ main::after {
 .kontakt-sms { display: flex; gap: 12px; align-items: center; margin-top: 18px; padding-top: 16px; border-top: 1px solid rgba(255, 255, 255, 0.35); }
 .kontakt-sms-ikona { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 14px; background: #fff; color: var(--zelena-tmava); }
 .kontakt-sms .ikona { width: 24px; height: 24px; }
-.kontakt-sms a { display: block; font-size: 22px; line-height: 28px; font-weight: 800; color: #fff; text-decoration: none; }
+.kontakt-sms a { display: block; font-family: var(--pismo-nadpisy); font-size: 22px; line-height: 28px; font-weight: 800; color: #fff; text-decoration: none; }
 .kontakt-sms span { font-size: 14px; line-height: 20px; }
 .kontakt-linka .btn { align-self: stretch; margin-top: 18px; padding: 12px 22px; font-size: 16px; background: #fff; color: var(--zelena-tmava); }
 .kontakt-linka .btn:hover { background: var(--tint-zelena); }
@@ -800,6 +813,7 @@ a.od-cena-suma:hover { text-decoration: underline; }
 .od-cena-uz, .od-cena-za { font-size: 17px; line-height: 24px; font-weight: 600; }
 
 .od-cena-suma {
+    font-family: var(--pismo-nadpisy);
     font-size: 52px;
     line-height: 1;
     font-weight: 800;
@@ -868,6 +882,7 @@ a.od-cena-suma:hover { text-decoration: underline; }
 .bok-telefon {
     display: block;
     margin: 6px 0 12px;
+    font-family: var(--pismo-nadpisy);
     font-size: 32px;
     line-height: 38px;
     font-weight: 800;
@@ -903,6 +918,7 @@ a.od-cena-suma:hover { text-decoration: underline; }
     gap: 8px;
     margin-top: 28px;
     padding: 10px 0;
+    font-family: var(--pismo-nadpisy);
     font-size: 17px;
     line-height: 24px;
     font-weight: 700;
@@ -994,7 +1010,7 @@ a.od-cena-suma:hover { text-decoration: underline; }
 .prenos-udaje > div + div { border-top: 1px solid var(--border); }
 .prenos-udaje dt { font-size: 15px; line-height: 22px; color: var(--muted); }
 .prenos-udaje dd { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 8px 0 0; }
-.prenos-hodnota { font-size: 24px; line-height: 30px; font-weight: 800; color: var(--base); text-decoration: none; overflow-wrap: anywhere; }
+.prenos-hodnota { font-family: var(--pismo-nadpisy); font-size: 24px; line-height: 30px; font-weight: 800; color: var(--base); text-decoration: none; overflow-wrap: anywhere; }
 a.prenos-hodnota { color: var(--zelena-tmava); }
 a.prenos-hodnota:hover { text-decoration: underline; }
 .prenos-kluc { padding: 12px 22px; font-size: 16px; }
@@ -1212,7 +1228,7 @@ html.cookie-otvorene .na-vrch { display: none; }
 }
 
 .cookie-znak .ikona { width: 20px; height: 20px; }
-.cookie strong { font-size: 16px; line-height: 22px; font-weight: 800; }
+.cookie strong { font-family: var(--pismo-nadpisy); font-size: 16px; line-height: 22px; font-weight: 800; }
 .cookie p { margin: 0; font-size: 14px; line-height: 21px; }
 .cookie a { color: var(--zelena-tmava); font-weight: 700; }
 .cookie-tlacidla { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 14px; }
