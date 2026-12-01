@@ -377,21 +377,21 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 46px;
-    height: 46px;
-    border-radius: 14px;
+    width: 53px;
+    height: 53px;
+    border-radius: 50%;
+    box-shadow: 0 0 0 3px #F6F6F6;
     --ikona-rgb: 111, 150, 50;
-    color: var(--zelena-tmava);
 }
 
 .vyhoda-ikona, .otazka-ikona, .onas-znak {
-    border: 1px solid rgba(var(--ikona-rgb), 0.35);
-    background: linear-gradient(135deg, rgba(var(--ikona-rgb), 0.2), rgba(var(--ikona-rgb), 0.08)) #fff;
+    background: rgb(var(--ikona-rgb));
+    color: #fff;
 }
 
-.vyhoda-ikona .ikona { width: 22px; height: 22px; }
-#internet .vyhoda-ikona { --ikona-rgb: 195, 0, 158; color: var(--cyan); }
-#televizia .vyhoda-ikona { --ikona-rgb: 0, 144, 190; color: #0090BE; }
+.vyhoda-ikona .ikona { width: 27px; height: 27px; }
+#internet .vyhoda-ikona { --ikona-rgb: 195, 0, 158; }
+#televizia .vyhoda-ikona { --ikona-rgb: 0, 144, 190; }
 #televizia .vyhody a { color: #0090BE; }
 
 .sekcia { padding: 96px 0; }
@@ -600,15 +600,14 @@ main::after {
     width: 40px;
     height: 40px;
     margin: -8px 0;
-    border-radius: 12px;
+    border-radius: 50%;
     --ikona-rgb: 195, 0, 158;
-    color: var(--cyan);
 }
 
-.otazka-ikona .ikona { width: 20px; height: 20px; }
-.otazka:nth-child(4n+2) .otazka-ikona { --ikona-rgb: 0, 144, 190; color: #0090BE; }
-.otazka:nth-child(4n+3) .otazka-ikona { --ikona-rgb: 111, 150, 50; color: var(--zelena-tmava); }
-.otazka:nth-child(4n) .otazka-ikona { --ikona-rgb: 33, 60, 146; color: var(--blue-dark); }
+.otazka-ikona .ikona { width: 22px; height: 22px; }
+.otazka:nth-child(4n+2) .otazka-ikona { --ikona-rgb: 0, 144, 190; }
+.otazka:nth-child(4n+3) .otazka-ikona { --ikona-rgb: 111, 150, 50; }
+.otazka:nth-child(4n) .otazka-ikona { --ikona-rgb: 33, 60, 146; }
 
 .otazka summary::after {
     content: '';
@@ -737,7 +736,18 @@ main::after {
 .kontakt-udaje i { font-style: normal; white-space: nowrap; }
 .kontakt-udaje .ikona { width: 17px; height: 17px; margin-right: 8px; vertical-align: -3px; color: var(--zelena-tmava); }
 .kontakt-spojenie a { font-size: 19px; line-height: 26px; }
-.kontakt-spojenie .ikona { width: 20px; height: 20px; margin-right: 8px; vertical-align: -4px; }
+.kontakt-udaje p .ikona, .kontakt-udaje span .ikona, .kontakt-spojenie .ikona {
+    box-sizing: border-box;
+    width: 24px;
+    height: 24px;
+    padding: 5px;
+    margin: -1px 10px 0 0;
+    vertical-align: top;
+    border-radius: 50%;
+    background: var(--zelena-tmava);
+    color: #fff;
+}
+.kontakt-spojenie .ikona { margin-top: 1px; }
 .kontakt-obce { margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border); }
 .kontakt-udaje .kontakt-pokrytie { display: flex; padding: 11px 20px; font-size: 15px; color: #fff; }
 .kontakt-udaje .kontakt-pokrytie:hover { color: #fff; }
@@ -813,14 +823,11 @@ a.od-cena-suma:hover { text-decoration: underline; }
 .podstranka-text p { margin: 0 0 14px; max-width: 720px; font-size: 17px; line-height: 28px; }
 .podstranka-text a { color: var(--zelena); font-weight: 600; }
 .sekcia .podstranka-text .onas-nadpis { display: flex; align-items: center; gap: 14px; }
-.onas-znak { display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 12px; --ikona-rgb: 195, 0, 158; color: var(--cyan); }
-.onas-znak .ikona { width: 20px; height: 20px; }
-.onas-nadpis:nth-of-type(2) .onas-znak { --ikona-rgb: 0, 144, 190; color: #0090BE; }
-.onas-nadpis:nth-of-type(3) .onas-znak { --ikona-rgb: 111, 150, 50; color: var(--zelena-tmava); }
-.onas-nadpis:nth-of-type(4) .onas-znak {
-    border-color: transparent;
-    background: linear-gradient(135deg, rgba(195, 0, 158, 0.14), rgba(0, 169, 224, 0.12), rgba(122, 184, 0, 0.14)) padding-box, linear-gradient(#fff, #fff) padding-box, linear-gradient(135deg, rgba(195, 0, 158, 0.45), rgba(0, 169, 224, 0.45), rgba(122, 184, 0, 0.45)) border-box;
-}
+.onas-znak { display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 50%; --ikona-rgb: 195, 0, 158; }
+.onas-znak .ikona { width: 22px; height: 22px; }
+.onas-nadpis:nth-of-type(2) .onas-znak { --ikona-rgb: 0, 144, 190; }
+.onas-nadpis:nth-of-type(3) .onas-znak { --ikona-rgb: 111, 150, 50; }
+.onas-nadpis:nth-of-type(4) .onas-znak { background: linear-gradient(135deg, #C3009E, #00A9E0, #7AB800); }
 
 .poznamka {
     max-width: 720px;
@@ -1132,7 +1139,7 @@ a.prenos-hodnota:hover { text-decoration: underline; }
     .sekcia { padding: 64px 0; }
     .sekcia-hlava { margin-bottom: 28px; }
     .uvod { font-size: 18px; line-height: 27px; }
-    .vyhody li { display: grid; grid-template-columns: 46px 1fr; align-content: center; column-gap: 14px; padding: 18px; }
+    .vyhody li { display: grid; grid-template-columns: 53px 1fr; align-content: center; column-gap: 14px; padding: 18px; }
     .vyhoda-ikona { grid-row: span 2; }
     .vyhody strong { margin: 0 0 2px; }
     .kontakt-linka { padding: 28px 24px; border-radius: 22px; }
