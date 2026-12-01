@@ -381,7 +381,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     height: 53px;
     border-radius: 50%;
     box-shadow: 0 0 0 3px #F6F6F6;
-    --ikona-rgb: 111, 150, 50;
+    --ikona-rgb: 122, 184, 0;
 }
 
 .vyhoda-ikona, .otazka-ikona, .onas-znak {
@@ -391,7 +391,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 
 .vyhoda-ikona .ikona { width: 27px; height: 27px; }
 #internet .vyhoda-ikona { --ikona-rgb: 195, 0, 158; }
-#televizia .vyhoda-ikona { --ikona-rgb: 0, 144, 190; }
+#televizia .vyhoda-ikona { --ikona-rgb: 0, 169, 224; }
 #televizia .vyhody a { color: #0090BE; }
 
 .sekcia { padding: 96px 0; }
@@ -605,8 +605,8 @@ main::after {
 }
 
 .otazka-ikona .ikona { width: 22px; height: 22px; }
-.otazka:nth-child(4n+2) .otazka-ikona { --ikona-rgb: 0, 144, 190; }
-.otazka:nth-child(4n+3) .otazka-ikona { --ikona-rgb: 111, 150, 50; }
+.otazka:nth-child(4n+2) .otazka-ikona { --ikona-rgb: 0, 169, 224; }
+.otazka:nth-child(4n+3) .otazka-ikona { --ikona-rgb: 122, 184, 0; }
 .otazka:nth-child(4n) .otazka-ikona { --ikona-rgb: 33, 60, 146; }
 
 .otazka summary::after {
@@ -744,7 +744,7 @@ main::after {
     margin: -1px 10px 0 0;
     vertical-align: top;
     border-radius: 50%;
-    background: var(--zelena-tmava);
+    background: var(--green);
     color: #fff;
 }
 .kontakt-spojenie .ikona { margin-top: 1px; }
@@ -825,8 +825,8 @@ a.od-cena-suma:hover { text-decoration: underline; }
 .sekcia .podstranka-text .onas-nadpis { display: flex; align-items: center; gap: 14px; }
 .onas-znak { display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 50%; --ikona-rgb: 195, 0, 158; }
 .onas-znak .ikona { width: 22px; height: 22px; }
-.onas-nadpis:nth-of-type(2) .onas-znak { --ikona-rgb: 0, 144, 190; }
-.onas-nadpis:nth-of-type(3) .onas-znak { --ikona-rgb: 111, 150, 50; }
+.onas-nadpis:nth-of-type(2) .onas-znak { --ikona-rgb: 0, 169, 224; }
+.onas-nadpis:nth-of-type(3) .onas-znak { --ikona-rgb: 122, 184, 0; }
 .onas-nadpis:nth-of-type(4) .onas-znak { background: linear-gradient(135deg, #C3009E, #00A9E0, #7AB800); }
 
 .poznamka {
