@@ -158,7 +158,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     align-items: center;
     justify-content: center;
     gap: 10px;
-    padding: 15px 30px;
+    padding: 16px 30px 14px;
     border: 0;
     border-radius: 100px;
     font-family: var(--pismo-nadpisy);
@@ -170,7 +170,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 }
 
 .btn-obrys {
-    padding: 9px 18px;
+    padding: 10px 18px 8px;
     border: 1.5px solid var(--border);
     background: #fff;
     font-size: 15px;
@@ -179,6 +179,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 }
 
 .btn-obrys:hover { border-color: var(--base); }
+.btn .ikona { margin-top: -2px; }
 
 .btn-zelene { background: var(--zelena); color: #fff; }
 .btn-zelene:hover { background: var(--zelena-tmava); }
@@ -186,7 +187,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .btn-ruzove:hover { background: #A60086; }
 .btn-modre { background: var(--blue); color: #fff; }
 .btn-modre:hover { background: #0090BE; }
-.menu .btn-zelene { padding: 10px 20px; border: 1.5px solid var(--base); background: #fff; color: var(--base); font-size: 15px; font-weight: 600; }
+.menu .btn-zelene { padding: 11px 20px 9px; border: 1.5px solid var(--base); background: #fff; color: var(--base); font-size: 15px; font-weight: 600; }
 .menu .btn-zelene:hover { border-color: var(--zelena); background: #fff; color: var(--zelena-tmava); }
 
 .menu-skupina { position: relative; }
@@ -323,7 +324,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     position: relative;
     z-index: 1;
     align-self: flex-start;
-    padding: 11px 20px;
+    padding: 12px 20px 10px;
     border-radius: 100px;
     background: #fff;
     font-family: var(--pismo-nadpisy);
@@ -352,7 +353,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 @media (max-width: 1180px) {
     .dlazdica { padding: 24px 22px 22px; }
     .dlazdica-nazov { font-size: 26px; }
-    .dlazdica-tlacidlo { padding: 10px 16px; font-size: 15px; }
+    .dlazdica-tlacidlo { padding: 11px 16px 9px; font-size: 15px; }
 }
 
 .vyhody {
@@ -446,7 +447,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .pokrytie-prepinac { display: none; }
 
 .pokrytie-prepinac button {
-    padding: 10px 8px;
+    padding: 11px 8px 9px;
     border: 0;
     border-radius: 100px;
     background: none;
@@ -727,7 +728,7 @@ main::after {
 .kontakt-sms .ikona { width: 24px; height: 24px; }
 .kontakt-sms a { display: block; font-family: var(--pismo-nadpisy); font-size: 22px; line-height: 28px; font-weight: 800; color: #fff; text-decoration: none; }
 .kontakt-sms span { font-size: 14px; line-height: 20px; }
-.kontakt-linka .btn { align-self: stretch; margin-top: 18px; padding: 12px 22px; font-size: 16px; background: #fff; color: var(--zelena-tmava); }
+.kontakt-linka .btn { align-self: stretch; margin-top: 18px; padding: 13px 22px 11px; font-size: 16px; background: #fff; color: var(--zelena-tmava); }
 .kontakt-linka .btn:hover { background: var(--tint-zelena); }
 
 .kontakt-pobocka {
@@ -762,10 +763,10 @@ main::after {
 }
 .kontakt-spojenie .ikona { margin-top: 1px; }
 .kontakt-obce { margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border); }
-.kontakt-udaje .kontakt-pokrytie { display: flex; padding: 11px 20px; font-size: 15px; color: #fff; }
+.kontakt-udaje .kontakt-pokrytie { display: flex; padding: 12px 20px 10px; font-size: 15px; color: #fff; }
 .kontakt-udaje .kontakt-pokrytie:hover { color: #fff; }
-.kontakt-udaje .kontakt-pokrytie .ikona { width: 18px; height: 18px; margin: 0; vertical-align: 0; color: #fff; }
-.kontakt-navigacia { align-self: stretch; margin-top: auto; padding: 11px 20px; font-size: 15px; }
+.kontakt-udaje .kontakt-pokrytie .ikona { width: 18px; height: 18px; margin: -2px 0 0; vertical-align: 0; color: #fff; }
+.kontakt-navigacia { align-self: stretch; margin-top: auto; padding: 12px 20px 10px; font-size: 15px; }
 .kontakt-navigacia .ikona { width: 18px; height: 18px; }
 
 @media (max-width: 1180px) {
@@ -898,7 +899,7 @@ a.od-cena-suma:hover { text-decoration: underline; }
     width: 100%;
     justify-content: center;
     gap: 10px;
-    padding: 15px 20px;
+    padding: 16px 20px 14px;
     background: #fff;
     font-size: 16px;
     line-height: 22px;
@@ -971,7 +972,7 @@ a.od-cena-suma:hover { text-decoration: underline; }
 }
 
 .je-skopirovane .kopirovat-ok { opacity: 1; }
-.kopirovat-vsetko { margin-top: 18px; padding: 12px 22px; font-size: 16px; }
+.kopirovat-vsetko { margin-top: 18px; padding: 13px 22px 11px; font-size: 16px; }
 .kopirovat-vsetko .ikona { width: 18px; height: 18px; }
 
 .panel {
@@ -1013,7 +1014,7 @@ a.od-cena-suma:hover { text-decoration: underline; }
 .prenos-hodnota { font-family: var(--pismo-nadpisy); font-size: 24px; line-height: 30px; font-weight: 800; color: var(--base); text-decoration: none; overflow-wrap: anywhere; }
 a.prenos-hodnota { color: var(--zelena-tmava); }
 a.prenos-hodnota:hover { text-decoration: underline; }
-.prenos-kluc { padding: 12px 22px; font-size: 16px; }
+.prenos-kluc { padding: 13px 22px 11px; font-size: 16px; }
 .prenos-kluc .ikona { width: 18px; height: 18px; }
 
 .paticka {
@@ -1151,7 +1152,7 @@ a.prenos-hodnota:hover { text-decoration: underline; }
     .dlazdica { min-height: 190px; padding: 24px 22px 22px; border-radius: 22px; }
     .dlazdica-nazov { max-width: 62%; }
     .dlazdica-ikona { width: 190px; height: 190px; right: -36px; bottom: -40px; }
-    .dlazdica-tlacidlo { padding: 9px 16px; }
+    .dlazdica-tlacidlo { padding: 10px 16px 8px; }
     .sekcia { padding: 64px 0; }
     .sekcia-hlava { margin-bottom: 28px; }
     .uvod { font-size: 18px; line-height: 27px; }
@@ -1232,7 +1233,7 @@ html.cookie-otvorene .na-vrch { display: none; }
 .cookie p { margin: 0; font-size: 14px; line-height: 21px; }
 .cookie a { color: var(--zelena-tmava); font-weight: 700; }
 .cookie-tlacidla { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 14px; }
-.cookie-tlacidla .btn { padding: 10px 16px; font-size: 15px; line-height: 20px; }
+.cookie-tlacidla .btn { padding: 11px 16px 9px; font-size: 15px; line-height: 20px; }
 .cookie-suhlas { background: var(--zelena); color: #fff; }
 .cookie-suhlas:hover { background: var(--zelena-tmava); }
 
