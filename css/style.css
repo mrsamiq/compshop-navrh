@@ -141,6 +141,22 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 
 .logo img { display: block; width: 124px; height: 62px; }
 
+.logo-nuo {
+    display: flex;
+    flex: none;
+    align-items: center;
+    gap: 8px;
+    margin-left: -12px;
+    padding-left: 16px;
+    border-left: 1px solid var(--border);
+    font-size: 13px;
+    line-height: 16px;
+    color: var(--muted);
+    white-space: nowrap;
+}
+
+.logo-nuo img { display: block; width: 54px; height: 20px; }
+
 .menu {
     display: flex;
     align-items: center;
@@ -233,7 +249,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     .menu-skupina:hover .menu-rozbal .ikona { transform: rotate(180deg); }
     .menu { flex: 1; }
     .menu > a:first-child { margin-left: auto; }
-    .menu .btn { margin-left: auto; }
 }
 
 .menu-tlacidlo {
@@ -279,8 +294,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 
 .dlazdice {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 16px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 1fr;
+    gap: 24px;
     text-align: left;
 }
 
@@ -291,9 +307,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    min-height: 400px;
-    padding: 28px 26px 26px;
-    border-radius: 24px;
+    min-height: 268px;
+    padding: 36px 40px;
+    border-radius: 28px;
     color: #fff;
     text-decoration: none;
     transition: transform 0.2s ease;
@@ -301,26 +317,35 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 
 .dlazdica:hover { transform: translateY(-3px); }
 
+.dlazdica-text { position: relative; z-index: 1; display: block; max-width: 250px; }
+
 .dlazdica-nazov {
-    position: relative;
-    z-index: 1;
     display: block;
     font-family: var(--pismo-nadpisy);
-    font-size: 30px;
-    line-height: 1.12;
+    font-size: 34px;
+    line-height: 1.1;
     font-weight: 800;
     letter-spacing: -0.015em;
 }
 
+.dlazdica-popis {
+    display: block;
+    margin-top: 10px;
+    font-size: 17px;
+    line-height: 25px;
+    font-weight: 500;
+}
+
 .dlazdica-ikona {
     position: absolute;
-    right: -70px;
-    bottom: 40px;
-    width: 300px;
-    height: 300px;
+    right: -64px;
+    bottom: -84px;
+    width: 340px;
+    height: 340px;
 }
 
 .dlazdica-tlacidlo {
+    display: none;
     position: relative;
     z-index: 1;
     align-self: flex-start;
@@ -334,27 +359,41 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     white-space: nowrap;
 }
 
-.dlazdica-internet { background: linear-gradient(170deg, var(--cyan) 45%, #D94CBF); }
+.dlazdica-sipka {
+    position: relative;
+    z-index: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    align-self: flex-start;
+    width: 48px;
+    height: 48px;
+    margin-top: 28px;
+    border-radius: 50%;
+    background: #fff;
+}
+
+.dlazdica-sipka .ikona { width: 22px; height: 22px; stroke-width: 2.5; }
+
+.dlazdica-internet { background: var(--cyan); }
 .dlazdica-internet .dlazdica-tlacidlo { color: #A60086; }
+.dlazdica-internet .dlazdica-sipka { color: var(--cyan); }
 .dlazdica-internet .dlazdica-ikona { fill: #A60086; }
 
-.dlazdica-televizia { background: linear-gradient(170deg, #0099D0, var(--blue) 45%, #51C7ED); }
+.dlazdica-televizia { background: var(--blue); }
 .dlazdica-televizia .dlazdica-tlacidlo { color: #0081AE; }
+.dlazdica-televizia .dlazdica-sipka { color: #0090BE; }
 .dlazdica-televizia .dlazdica-ikona { fill: #0090BE; }
 
-.dlazdica-servis { background: linear-gradient(170deg, #6FA800, var(--green) 45%, #9ED146); }
+.dlazdica-servis { background: var(--green); }
 .dlazdica-servis .dlazdica-tlacidlo { color: #5A8A00; }
+.dlazdica-servis .dlazdica-sipka { color: #689C00; }
 .dlazdica-servis .dlazdica-ikona { fill: #689C00; }
 
-.dlazdica-dokumenty { background: linear-gradient(170deg, #1B3380, var(--blue-dark) 45%, #4661B7); }
+.dlazdica-dokumenty { background: var(--blue-dark); }
 .dlazdica-dokumenty .dlazdica-tlacidlo { color: var(--blue-dark); }
+.dlazdica-dokumenty .dlazdica-sipka { color: var(--blue-dark); }
 .dlazdica-dokumenty .dlazdica-ikona { fill: #18307A; }
-
-@media (max-width: 1180px) {
-    .dlazdica { padding: 24px 22px 22px; }
-    .dlazdica-nazov { font-size: 26px; }
-    .dlazdica-tlacidlo { padding: 11px 16px 9px; font-size: 15px; }
-}
 
 .vyhody {
     grid-column: 1 / -1;
@@ -1111,13 +1150,15 @@ a.prenos-hodnota:hover { text-decoration: underline; }
 @media (max-width: 1000px) {
     .paticka-stlpce { grid-template-columns: 1fr 1fr; }
     .hero-riadok { flex-direction: column; align-items: flex-start; gap: 6px; }
-    .dlazdice { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .dlazdica { min-height: 300px; }
-    .dlazdica-ikona { width: 220px; height: 220px; right: -50px; bottom: 50px; }
+    .dlazdica { padding: 30px 28px; }
+    .dlazdica-text { max-width: 200px; }
+    .dlazdica-nazov { font-size: 28px; }
+    .dlazdica-ikona { width: 250px; height: 250px; right: -46px; bottom: -62px; }
 }
 
 @media (max-width: 760px) {
     .dokumenty { grid-template-columns: 1fr; }
+    .dlazdice { grid-template-columns: 1fr; gap: 16px; }
 }
 
 @media (max-width: 760px) {
@@ -1134,6 +1175,8 @@ a.prenos-hodnota:hover { text-decoration: underline; }
     html { scroll-padding-top: 84px; }
     .hlavicka .wrap { height: 64px; gap: 12px; }
     .hlavicka .logo img { width: 104px; height: 52px; }
+    .logo-nuo { gap: 6px; margin-left: 0; padding-left: 12px; font-size: 12px; }
+    .logo-nuo img { width: 46px; height: 17px; }
     .horny-riadok { font-size: 14px; }
     .horny-riadok .wrap { height: 42px; }
     .horny-riadok .wrap > a + a::before { margin: 0 10px; }
@@ -1148,11 +1191,17 @@ a.prenos-hodnota:hover { text-decoration: underline; }
         clip: rect(0 0 0 0);
         white-space: nowrap;
     }
-    .dlazdice { grid-template-columns: 1fr; gap: 12px; }
+    .dlazdice { grid-auto-rows: auto; gap: 12px; }
     .dlazdica { min-height: 190px; padding: 24px 22px 22px; border-radius: 22px; }
-    .dlazdica-nazov { max-width: 62%; }
+    .dlazdica-text { max-width: none; }
+    .dlazdica-nazov { max-width: 62%; font-size: 26px; line-height: 1.12; }
+    .dlazdica-popis, .dlazdica-sipka { display: none; }
     .dlazdica-ikona { width: 190px; height: 190px; right: -36px; bottom: -40px; }
-    .dlazdica-tlacidlo { padding: 10px 16px 8px; }
+    .dlazdica-tlacidlo { display: block; padding: 10px 16px 8px; font-size: 15px; }
+    .dlazdica-internet { background: linear-gradient(170deg, var(--cyan) 45%, #D94CBF); }
+    .dlazdica-televizia { background: linear-gradient(170deg, #0099D0, var(--blue) 45%, #51C7ED); }
+    .dlazdica-servis { background: linear-gradient(170deg, #6FA800, var(--green) 45%, #9ED146); }
+    .dlazdica-dokumenty { background: linear-gradient(170deg, #1B3380, var(--blue-dark) 45%, #4661B7); }
     .sekcia { padding: 64px 0; }
     .sekcia-hlava { margin-bottom: 28px; }
     .uvod { font-size: 18px; line-height: 27px; }
@@ -1296,6 +1345,10 @@ html.cookie-otvorene .na-vrch { display: none; }
     .cookie { left: 16px; right: 16px; bottom: 88px; width: auto; }
     .otazka summary { gap: 14px; padding: 16px 18px 16px 8px; }
     .otazka p { padding: 0 18px 18px; }
+}
+
+@media (max-width: 359px) {
+    .logo-nuo { flex-direction: column; align-items: flex-start; gap: 2px; font-size: 11px; line-height: 13px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="100mm" height="37mm" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 10000 3700"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .fil2 {fill:#C3009E;fill-rule:nonzero}
+    .fil1 {fill:#7AB800;fill-rule:nonzero}
+    .fil0 {fill:#00A9E0;fill-rule:nonzero}
+    .fil4 {fill:#213C92;fill-rule:nonzero}
+    .fil3 {fill:#00783F;fill-rule:nonzero}
+   ]]>
+  </style>
+ </defs>
+ <g id="Layer_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <g id="_605518360">
+   <path class="fil0" d="M5000 3698c-1019,0 -1847,-829 -1847,-1848l0 -1631 1016 0 0 1631c0,458 373,831 831,831 458,0 830,-373 830,-831l0 -1631 1018 0 0 1631c0,1019 -829,1848 -1848,1848z"/>
+   <path class="fil1" d="M8152 1019c-457,0 -830,373 -830,831 0,458 373,831 830,831 458,0 831,-373 831,-831 0,-458 -373,-831 -831,-831zm0 2679c-1018,0 -1847,-829 -1847,-1848 0,-1019 829,-1848 1847,-1848 1019,0 1848,829 1848,1848 0,1019 -829,1848 -1848,1848z"/>
+   <path class="fil2" d="M3695 3481l-1017 0 0 -1631c0,-458 -373,-831 -830,-831 -458,0 -831,373 -831,831l0 1631 -1017 0 0 -1631c0,-1019 829,-1848 1848,-1848 1018,0 1847,829 1847,1848l0 1631z"/>
+   <path class="fil3" d="M6848 1850l0 -1307c-335,335 -543,797 -543,1307 0,352 99,682 271,963 172,-281 272,-610 272,-963z"/>
+   <path class="fil4" d="M3695 1850c0,-510 -208,-972 -542,-1306l0 1306c0,510 207,972 542,1307l0 -1307z"/>
+  </g>
+ </g>
+</svg>
