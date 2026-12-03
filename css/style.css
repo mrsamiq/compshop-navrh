@@ -142,6 +142,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .logo img { display: block; width: 124px; height: 62px; }
 
 .logo-nuo {
+    position: relative;
+    top: 5px;
     display: flex;
     flex: none;
     align-items: center;
@@ -723,7 +725,6 @@ main::after {
 .subory .ikona { color: var(--muted); }
 .subory .ikona:first-child { color: var(--zelena); }
 .subory a:hover > span { color: var(--zelena); }
-.cenniky { max-width: 720px; }
 .cennik-odkaz { margin: 24px 0 0; font-size: 16px; line-height: 24px; }
 .cennik-odkaz a { color: var(--zelena); font-weight: 600; }
 
@@ -882,18 +883,6 @@ a.od-cena-suma:hover { text-decoration: underline; }
 .onas-nadpis:nth-of-type(2) .onas-znak { --ikona-rgb: 0, 169, 224; }
 .onas-nadpis:nth-of-type(3) .onas-znak { --ikona-rgb: 122, 184, 0; }
 .onas-nadpis:nth-of-type(4) .onas-znak { background: linear-gradient(135deg, #C3009E, #00A9E0, #7AB800); }
-
-.poznamka {
-    max-width: 720px;
-    margin: 0 0 18px;
-    padding: 18px 22px;
-    border-radius: 16px;
-    background: var(--tint-zelena);
-    font-size: 16px;
-    line-height: 25px;
-}
-
-.podstranka-text .poznamka { font-size: 16px; line-height: 25px; }
 
 .podstranka-bok { position: sticky; top: 100px; }
 
@@ -1175,7 +1164,7 @@ a.prenos-hodnota:hover { text-decoration: underline; }
     html { scroll-padding-top: 84px; }
     .hlavicka .wrap { height: 64px; gap: 12px; }
     .hlavicka .logo img { width: 104px; height: 52px; }
-    .logo-nuo { gap: 6px; margin-left: 0; padding-left: 12px; font-size: 12px; }
+    .logo-nuo { top: 3.5px; gap: 6px; margin-left: 0; padding-left: 12px; font-size: 12px; }
     .logo-nuo img { width: 46px; height: 17px; }
     .horny-riadok { font-size: 14px; }
     .horny-riadok .wrap { height: 42px; }
