@@ -24,7 +24,7 @@
     <link rel="preload" href="../fonts/Flexo-Regular.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="../fonts/Flexo-Bold.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="../fonts/Flexo-Black.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="../css/style.css?v=a2712376">
+    <link rel="stylesheet" href="../css/style.css?v=8eeaa77d">
     </head>
 <body>
     <div class="horny-riadok">
@@ -44,6 +44,15 @@
                 <a href="../#internet">Internet</a>
                 <a href="../#televizia">Televízia</a>
                 <div class="menu-skupina">
+                    <button class="menu-rozbal" type="button" aria-expanded="false" aria-controls="menu-firmy">Pre firmy<svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+                    <div class="podmenu" id="menu-firmy">
+                        <a href="../internet-pre-firmy/">Internet pre firmy</a>
+                        <a href="../vystavba-a-sprava-sieti/">Výstavba a správa sietí</a>
+                        <a href="../kamerove-systemy/">Kamerové systémy</a>
+                        <a href="../zabezpecovacie-systemy/">Zabezpečovacie systémy</a>
+                    </div>
+                </div>
+                <div class="menu-skupina">
                     <button class="menu-rozbal" type="button" aria-expanded="false" aria-controls="menu-zakaznici">Pre zákazníkov<svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
                     <div class="podmenu" id="menu-zakaznici">
                         <a href="../dokumenty/">Dokumenty na stiahnutie</a>
@@ -61,10 +70,13 @@
 
     <main>
         <section class="podstranka-hlava">
-            <div class="wrap">
-                <p class="podstranka-cesta"><a href="../#firmy">Pre firmy</a></p>
-                <h1>Kamerové systémy pre firmy</h1>
-                <p class="uvod">Zvýšte bezpečnosť ľudí a&nbsp;majetku vo firme. Videozáznamy z&nbsp;kamerového systému môžete použiť aj na právne úkony.</p>
+            <div class="wrap podstranka-hlava-dvojica">
+                <div>
+                    <p class="podstranka-cesta"><a href="../#firmy">Pre firmy</a></p>
+                    <h1>Kamerové systémy pre firmy</h1>
+                    <p class="uvod">Zvýšte bezpečnosť ľudí a&nbsp;majetku vo firme. Videozáznamy z&nbsp;kamerového systému môžete použiť aj na právne úkony.</p>
+                </div>
+                <img class="podstranka-hlava-obrazok" src="../img/firmy-kamery.webp" alt="Kamerový systém pre firmy: kamery, záznamové zariadenie a monitor" width="1200" height="692">
             </div>
         </section>
 
