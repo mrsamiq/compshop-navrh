@@ -1262,6 +1262,7 @@ a.prenos-hodnota:hover { text-decoration: underline; }
     .sekcia { padding: 64px 0; }
     .sekcia-hlava { margin-bottom: 28px; }
     .uvod { font-size: 16px; line-height: 24px; }
+    .podstranka-hlava-dvojica .uvod { display: none; }
     .vyhody li { display: grid; grid-template-columns: 53px 1fr; align-content: center; column-gap: 14px; padding: 18px; }
     .vyhoda-ikona { grid-row: span 2; }
     .vyhody strong { margin: 0 0 2px; }
