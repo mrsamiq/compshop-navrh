@@ -167,24 +167,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 
 .logo img { display: block; width: 124px; height: 62px; }
 
-.logo-nuo {
-    position: relative;
-    top: 5px;
-    display: flex;
-    flex: none;
-    align-items: center;
-    gap: 8px;
-    margin-left: -12px;
-    padding-left: 16px;
-    border-left: 1px solid var(--border);
-    font-size: 13px;
-    line-height: 16px;
-    color: var(--muted);
-    white-space: nowrap;
-}
-
-.logo-nuo img { display: block; width: 54px; height: 20px; }
-
 .menu {
     display: flex;
     align-items: center;
@@ -404,6 +386,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 }
 
 .dlazdica-sipka .ikona { width: 22px; height: 22px; stroke-width: 2.5; }
+
+.dlazdica-nuo { position: absolute; z-index: 1; top: 28px; right: 28px; width: 72px; height: auto; }
 
 .dlazdica-internet { background: var(--cyan); }
 .dlazdica-internet .dlazdica-tlacidlo { color: #A60086; }
@@ -1219,8 +1203,6 @@ a.od-cena-suma:hover { text-decoration: underline; }
     html { scroll-padding-top: 84px; }
     .hlavicka .wrap { height: 64px; gap: 12px; }
     .hlavicka .logo img { width: 104px; height: 52px; }
-    .logo-nuo { top: 3.5px; gap: 6px; margin-left: 0; padding-left: 12px; font-size: 12px; }
-    .logo-nuo img { width: 46px; height: 17px; }
     .horny-riadok { font-size: 14px; }
     .horny-riadok .wrap { height: 42px; }
     .horny-riadok .wrap > a + a::before { margin: 0 10px; }
@@ -1242,6 +1224,7 @@ a.od-cena-suma:hover { text-decoration: underline; }
     .dlazdica-popis, .dlazdica-sipka { display: none; }
     .dlazdica-ikona { width: 190px; height: 190px; right: -36px; bottom: -40px; }
     .dlazdica-tlacidlo { display: block; padding: 10px 16px 8px; font-size: 15px; }
+    .dlazdica-nuo { top: 18px; right: 18px; width: 56px; }
     .dlazdica-internet { background: linear-gradient(170deg, var(--cyan) 45%, #D94CBF); }
     .dlazdica-televizia { background: linear-gradient(170deg, #0099D0, var(--blue) 45%, #51C7ED); }
     .dlazdica-firmy { background: linear-gradient(170deg, #6FA800, var(--green) 45%, #9ED146); }
@@ -1390,10 +1373,6 @@ html.cookie-otvorene .na-vrch { display: none; }
     .cookie { left: 16px; right: 16px; bottom: 88px; width: auto; }
     .otazka summary { gap: 14px; padding: 16px 18px 16px 8px; }
     .otazka p { padding: 0 18px 18px; }
-}
-
-@media (max-width: 359px) {
-    .logo-nuo { flex-direction: column; align-items: flex-start; gap: 2px; font-size: 11px; line-height: 13px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
