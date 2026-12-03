@@ -319,7 +319,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 
 .dlazdica:hover { transform: translateY(-3px); }
 
-.dlazdica-text { position: relative; z-index: 1; display: block; max-width: 250px; }
+.dlazdica-text { position: relative; z-index: 1; display: block; max-width: 290px; }
 
 .dlazdica-nazov {
     display: block;
