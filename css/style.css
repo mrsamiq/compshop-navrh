@@ -1222,10 +1222,6 @@ a.od-cena-suma:hover { text-decoration: underline; }
     .dlazdica-ikona { width: 190px; height: 190px; right: -36px; bottom: -40px; }
     .dlazdica-tlacidlo { display: block; padding: 10px 16px 8px; font-size: 15px; }
     .dlazdica-nuo { top: 18px; right: 18px; width: 56px; }
-    .dlazdica-internet { background: linear-gradient(170deg, var(--cyan) 45%, #D94CBF); }
-    .dlazdica-televizia { background: linear-gradient(170deg, #0099D0, var(--blue) 45%, #51C7ED); }
-    .dlazdica-firmy { background: linear-gradient(170deg, #6FA800, var(--green) 45%, #9ED146); }
-    .dlazdica-servis { background: linear-gradient(170deg, #1B3380, var(--blue-dark) 45%, #4661B7); }
     .sekcia { padding: 64px 0; }
     .sekcia-hlava { margin-bottom: 28px; }
     .uvod { font-size: 16px; line-height: 24px; }
