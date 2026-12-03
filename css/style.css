@@ -990,6 +990,14 @@ a.od-cena-suma:hover { text-decoration: underline; }
 .bok-tiez a { color: #fff; font-weight: 700; text-decoration: none; white-space: nowrap; }
 .bok-tiez a:hover { text-decoration: underline; }
 
+.bok-zaujem { margin-bottom: 20px; background: var(--blue-dark); }
+.bok-zaujem p { margin-bottom: 22px; }
+.bok-zaujem-odkaz { display: flex; align-items: center; gap: 12px; font-family: var(--pismo-nadpisy); font-size: 20px; line-height: 26px; color: #fff; text-decoration: none; overflow-wrap: anywhere; }
+.bok-zaujem-odkaz + .bok-zaujem-odkaz { margin-top: 14px; }
+.bok-zaujem-odkaz:hover { text-decoration: underline; }
+.bok-zaujem-znak { display: grid; flex: none; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: #fff; color: var(--blue-dark); }
+.bok-zaujem-znak .ikona { width: 20px; height: 20px; }
+
 .sekcia-odkaz {
     display: inline-flex;
     align-items: center;
