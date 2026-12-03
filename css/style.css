@@ -1256,6 +1256,10 @@ a.od-cena-suma:hover { text-decoration: underline; }
     .kontakt-linka { padding: 28px 24px; border-radius: 22px; }
     .kontakty { grid-template-columns: 1fr; }
     .kontakt-linka { grid-row: auto; }
+    .linky { gap: 0; overflow: hidden; border-radius: 22px; background: var(--zelena); }
+    .linky .kontakt-linka { border-radius: 0; background: none; }
+    .linky .kontakt-linka + .kontakt-linka { margin: 0 24px; padding: 22px 0 28px; border-top: 1px solid rgba(255, 255, 255, 0.35); }
+    .linky .kontakt-linka:first-child { padding-bottom: 24px; }
     .kontakt-pobocka { padding: 22px 24px; border-radius: 22px; }
     .paticka-stlpce { grid-template-columns: 1fr; gap: 28px; padding-top: 44px; padding-bottom: 32px; }
     .paticka .paticka-spodok { flex-direction: column; align-items: center; gap: 6px; text-align: center; }
