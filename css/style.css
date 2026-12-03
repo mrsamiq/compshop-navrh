@@ -1261,7 +1261,7 @@ a.prenos-hodnota:hover { text-decoration: underline; }
     .dlazdica-servis { background: linear-gradient(170deg, #1B3380, var(--blue-dark) 45%, #4661B7); }
     .sekcia { padding: 64px 0; }
     .sekcia-hlava { margin-bottom: 28px; }
-    .uvod { font-size: 18px; line-height: 27px; }
+    .uvod { font-size: 16px; line-height: 24px; }
     .vyhody li { display: grid; grid-template-columns: 53px 1fr; align-content: center; column-gap: 14px; padding: 18px; }
     .vyhoda-ikona { grid-row: span 2; }
     .vyhody strong { margin: 0 0 2px; }
