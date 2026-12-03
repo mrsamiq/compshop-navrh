@@ -9,10 +9,10 @@
     --base: #2D4255;
     --border: #E8E8E8;
     --muted: #6B7785;
-    --zelena: #8BBC3F;
+    --zelena: #7AB800;
     --tmava: #2C2A29;
-    --zelena-tmava: #6F9632;
-    --tint-zelena: #F1F7E8;
+    --zelena-tmava: #5A8A00;
+    --tint-zelena: #F2F8E6;
     --wrap: 1200px;
     --pismo-nadpisy: 'flexoblack', 'Figtree', system-ui, sans-serif;
 }
@@ -952,7 +952,7 @@ a.od-cena-suma:hover { text-decoration: underline; }
     bottom: -70px;
     width: 240px;
     height: 240px;
-    fill: #7AA736;
+    fill: #689C00;
 }
 
 .sekcia .bok-karta h3 { margin-bottom: 10px; font-size: 24px; line-height: 30px; font-weight: 700; }
