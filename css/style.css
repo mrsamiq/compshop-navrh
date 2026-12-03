@@ -877,6 +877,21 @@ a.od-cena-suma:hover { text-decoration: underline; }
 .sekcia .podstranka-text h3 { margin: 28px 0 10px; font-size: 20px; line-height: 26px; }
 .podstranka-text p { margin: 0 0 14px; max-width: 720px; font-size: 17px; line-height: 28px; }
 .podstranka-text a { color: var(--zelena); font-weight: 600; }
+.zoznam { margin: 0 0 18px; padding-left: 22px; max-width: 720px; font-size: 17px; line-height: 28px; }
+.zoznam li + li { margin-top: 4px; }
+.zoznam li::marker { color: var(--zelena); }
+
+.poznamka {
+    max-width: 720px;
+    margin: 0 0 18px;
+    padding: 18px 22px;
+    border-radius: 16px;
+    background: var(--tint-zelena);
+    font-size: 16px;
+    line-height: 25px;
+}
+
+.podstranka-text .poznamka { font-size: 16px; line-height: 25px; }
 .sekcia .podstranka-text .onas-nadpis { display: flex; align-items: center; gap: 14px; }
 .onas-znak { display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 50%; --ikona-rgb: 195, 0, 158; }
 .onas-znak .ikona { width: 22px; height: 22px; }
@@ -1098,6 +1113,9 @@ a.prenos-hodnota:hover { text-decoration: underline; }
 }
 
 .podstranka-hlava { padding: 38px 0 42px; background: var(--gray); }
+.podstranka-cesta { margin: 0 0 10px; font-size: 14px; line-height: 20px; font-weight: 700; color: var(--zelena-tmava); }
+.podstranka-cesta a { display: inline-block; margin: -12px 0; padding: 12px 0; text-decoration: none; }
+.podstranka-cesta a:hover { text-decoration: underline; }
 
 .podstranka-hlava h1 {
     max-width: 900px;
@@ -1316,7 +1334,7 @@ html.cookie-otvorene .na-vrch { display: none; }
 
 @media (max-width: 600px) {
     .sekcia .podstranka-text h2 { margin-top: 36px; font-size: 24px; line-height: 30px; }
-    .podstranka-text p { font-size: 16px; line-height: 26px; }
+    .podstranka-text p, .zoznam { font-size: 16px; line-height: 26px; }
     .bok-karta { padding: 26px 24px 30px; border-radius: 22px; }
 }
 
