@@ -781,11 +781,8 @@ main::after {
 }
 
 .kontakt-linka p { margin: 8px 0 0; font-size: 15px; line-height: 22px; }
-.kontakt-sms { display: flex; gap: 12px; align-items: center; margin-top: 18px; padding-top: 16px; border-top: 1px solid rgba(255, 255, 255, 0.35); }
-.kontakt-sms-ikona { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 14px; background: #fff; color: var(--zelena-tmava); }
-.kontakt-sms .ikona { width: 24px; height: 24px; }
-.kontakt-sms a { display: block; font-family: var(--pismo-nadpisy); font-size: 22px; line-height: 28px; font-weight: 800; color: #fff; text-decoration: none; }
-.kontakt-sms span { font-size: 14px; line-height: 20px; }
+.kontakt-poruchy { margin-top: 24px; padding-top: 22px; border-top: 1px solid rgba(255, 255, 255, 0.35); }
+.kontakt-poruchy .kontakt-telefon { font-size: clamp(26px, 2.2vw, 32px); }
 .kontakt-linka .btn { align-self: stretch; margin-top: 18px; padding: 13px 22px 11px; font-size: 16px; background: #fff; color: var(--zelena-tmava); }
 .kontakt-linka .btn:hover { background: var(--tint-zelena); }
 
