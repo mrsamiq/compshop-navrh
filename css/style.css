@@ -1200,9 +1200,7 @@ a.od-cena-suma:hover { text-decoration: underline; }
     html { scroll-padding-top: 84px; }
     .hlavicka .wrap { height: 64px; gap: 12px; }
     .hlavicka .logo img { width: 104px; height: 52px; }
-    .horny-riadok { font-size: 14px; }
-    .horny-riadok .wrap { height: 42px; }
-    .horny-riadok .wrap > a + a::before { margin: 0 10px; }
+    .horny-riadok { display: none; }
     .menu { padding: 4px 16px 16px; }
     .hero { padding: 24px 0 48px; }
     .hero-riadok {
@@ -1242,11 +1240,6 @@ a.od-cena-suma:hover { text-decoration: underline; }
     .paticka-spodok::before { left: 16px; right: 16px; }
     .podstranka-hlava { padding: 28px 0; }
     .podstranka-hlava h1 { font-size: 34px; }
-}
-
-@media (max-width: 359px) {
-    .horny-riadok { font-size: 13px; }
-    .horny-riadok .wrap > a + a::before { margin: 0 8px; }
 }
 
 .na-vrch {
