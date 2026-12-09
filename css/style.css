@@ -808,6 +808,7 @@ main::after {
     width: 24px;
     height: 24px;
     padding: 5px;
+    overflow: visible;
     margin: -1px 10px 0 0;
     vertical-align: top;
     border-radius: 50%;
