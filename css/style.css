@@ -823,7 +823,7 @@ main::after {
 .kontakt-navigacia { align-self: stretch; margin-top: auto; padding: 12px 20px 10px; font-size: 15px; }
 .kontakt-navigacia .ikona { width: 18px; height: 18px; }
 
-.kontakty .kontakt-linka { justify-content: flex-start; background: linear-gradient(170deg, #6FA800, var(--green) 45%, #9ED146); }
+.kontakty .kontakt-linka { justify-content: flex-start; }
 .kontakty .kontakt-znak { display: flex; flex: none; align-items: center; justify-content: center; width: 52px; height: 52px; margin-bottom: 20px; border-radius: 50%; background: #fff; color: var(--zelena-tmava); }
 .kontakty .kontakt-pobocka .kontakt-znak { background: var(--green); color: #fff; }
 .kontakty .kontakt-znak .ikona { width: 24px; height: 24px; margin: 0; padding: 0; background: none; color: inherit; }
