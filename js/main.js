@@ -293,6 +293,26 @@
         if (volbaCookie() === 'ano') { nacitajMeranie(); }
     }
 
+    var mapy = document.querySelectorAll('.kontakt-mapa[data-src]');
+    var nacitajMapu = function (mapa) {
+        if (mapa.querySelector('iframe')) { return; }
+        var ramec = document.createElement('iframe');
+        ramec.src = mapa.getAttribute('data-src');
+        ramec.title = 'Mapa: ' + mapa.getAttribute('data-nazov');
+        ramec.loading = 'lazy';
+        mapa.innerHTML = '';
+        mapa.appendChild(ramec);
+    };
+    var nacitajMapy = function () {
+        Array.prototype.forEach.call(mapy, nacitajMapu);
+    };
+    Array.prototype.forEach.call(mapy, function (mapa) {
+        mapa.querySelector('.kontakt-mapa-zobrazit').addEventListener('click', function () {
+            nacitajMapu(mapa);
+        });
+    });
+    if (volbaCookie() === 'ano') { nacitajMapy(); }
+
     var cookie = document.querySelector('.cookie');
     if (cookie) {
         var ukazCookie = function () {
@@ -309,7 +329,10 @@
                 }
                 cookie.hidden = true;
                 document.documentElement.classList.remove('cookie-otvorene');
-                if (volba === 'ano') { nacitajMeranie(); }
+                if (volba === 'ano') {
+                    nacitajMeranie();
+                    nacitajMapy();
+                }
             });
         });
         Array.prototype.forEach.call(document.querySelectorAll('.cookie-zmenit'), function (tlacidlo) {
