@@ -831,8 +831,8 @@ main::after {
 .sekcia .kontakty .kontakt-udaje h3 { font-size: 19px; line-height: 24px; }
 .kontakty .kontakt-linka .kontakt-telefon { font-size: clamp(26px, 2.6vw, 32px); }
 .kontakty .kontakt-linka p { margin: 10px 0 0; line-height: 23px; }
-.kontakty .kontakt-linka .btn { margin: 20px 0 24px; }
-.kontakty .kontakt-poruchy { margin-top: auto; }
+.kontakty .kontakt-linka .btn { margin-top: auto; }
+.kontakty .kontakt-poruchy { margin: 24px 0; }
 
 @media (max-width: 1180px) {
     .kontakty { grid-template-columns: repeat(2, minmax(0, 1fr)); }
