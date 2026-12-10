@@ -823,6 +823,17 @@ main::after {
 .kontakt-navigacia { align-self: stretch; margin-top: auto; padding: 12px 20px 10px; font-size: 15px; }
 .kontakt-navigacia .ikona { width: 18px; height: 18px; }
 
+.kontakty .kontakt-linka { justify-content: flex-start; background: linear-gradient(170deg, #6FA800, var(--green) 45%, #9ED146); }
+.kontakty .kontakt-znak { display: flex; flex: none; align-items: center; justify-content: center; width: 52px; height: 52px; margin-bottom: 20px; border-radius: 50%; background: #fff; color: var(--zelena-tmava); }
+.kontakty .kontakt-pobocka .kontakt-znak { background: var(--green); color: #fff; }
+.kontakty .kontakt-znak .ikona { width: 24px; height: 24px; margin: 0; padding: 0; background: none; color: inherit; }
+.sekcia .kontakty .kontakt-linka h3 { margin: 0 0 6px; font-size: 19px; line-height: 24px; }
+.sekcia .kontakty .kontakt-udaje h3 { font-size: 19px; line-height: 24px; }
+.kontakty .kontakt-linka .kontakt-telefon { font-size: clamp(26px, 2.6vw, 32px); }
+.kontakty .kontakt-linka p { margin: 10px 0 0; line-height: 23px; }
+.kontakty .kontakt-linka .btn { margin: 20px 0 24px; }
+.kontakty .kontakt-poruchy { margin-top: auto; }
+
 @media (max-width: 1180px) {
     .kontakty { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .kontakt-linka { grid-row: span 2; }
