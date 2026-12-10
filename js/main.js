@@ -293,6 +293,34 @@
         if (volbaCookie() === 'ano') { nacitajMeranie(); }
     }
 
+    var obsahOdkazy = document.querySelectorAll('.obsah a');
+    if (obsahOdkazy.length) {
+        var obsahNadpisy = [];
+        Array.prototype.forEach.call(document.querySelectorAll('.obsah-bok a'), function (odkaz) {
+            var nadpis = document.getElementById(odkaz.getAttribute('href').slice(1));
+            if (nadpis) { obsahNadpisy.push(nadpis); }
+        });
+        var obsahCaka = false;
+        var oznacObsah = function () {
+            obsahCaka = false;
+            var aktivny = obsahNadpisy.length ? obsahNadpisy[0].id : '';
+            var naKonci = window.innerHeight + window.pageYOffset >= document.documentElement.scrollHeight - 2;
+            obsahNadpisy.forEach(function (nadpis) {
+                var hore = nadpis.getBoundingClientRect().top;
+                if (hore < 140 || (naKonci && hore < window.innerHeight)) { aktivny = nadpis.id; }
+            });
+            Array.prototype.forEach.call(obsahOdkazy, function (odkaz) {
+                odkaz.classList.toggle('obsah-aktivny', odkaz.getAttribute('href') === '#' + aktivny);
+            });
+        };
+        window.addEventListener('scroll', function () {
+            if (obsahCaka) { return; }
+            obsahCaka = true;
+            window.requestAnimationFrame(oznacObsah);
+        }, { passive: true });
+        oznacObsah();
+    }
+
     var mapy = document.querySelectorAll('.kontakt-mapa[data-src]');
     var nacitajMapu = function (mapa) {
         if (mapa.querySelector('iframe')) { return; }
