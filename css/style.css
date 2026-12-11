@@ -953,20 +953,10 @@ a.od-cena-suma:hover { text-decoration: underline; }
     position: relative;
     z-index: 0;
     overflow: hidden;
-    padding: 32px 32px 36px;
+    padding: 32px 24px 36px;
     border-radius: 28px;
     background: var(--zelena);
     color: #fff;
-}
-
-.bok-ikona {
-    position: absolute;
-    z-index: -1;
-    right: -50px;
-    bottom: -70px;
-    width: 240px;
-    height: 240px;
-    fill: #689C00;
 }
 
 .sekcia .bok-karta h3 { margin-bottom: 10px; font-size: 24px; line-height: 30px; font-weight: 700; }
@@ -1390,7 +1380,7 @@ html.cookie-otvorene .na-vrch { display: none; }
 @media (max-width: 600px) {
     .sekcia .podstranka-text h2 { margin-top: 36px; font-size: 24px; line-height: 30px; }
     .podstranka-text p, .zoznam { font-size: 16px; line-height: 26px; }
-    .bok-karta { padding: 26px 24px 30px; border-radius: 22px; }
+    .bok-karta { padding: 26px 20px 30px; border-radius: 22px; }
 }
 
 @media (max-width: 600px) {
