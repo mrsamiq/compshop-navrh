@@ -990,9 +990,6 @@ a.od-cena-suma:hover { text-decoration: underline; }
 
 .bok-karta .btn:hover { background: var(--tint-zelena); }
 .bok-karta .btn .ikona { flex: none; color: var(--zelena); }
-.bok-karta .bok-tiez { margin: 18px 0 0; font-size: 15px; line-height: 22px; }
-.bok-tiez a { color: #fff; font-weight: 700; text-decoration: none; white-space: nowrap; }
-.bok-tiez a:hover { text-decoration: underline; }
 
 .bok-zaujem { margin-bottom: 20px; background: linear-gradient(180deg, #394A5A 0%, #2A3B45 100%); }
 .bok-zaujem p { margin-bottom: 22px; }
