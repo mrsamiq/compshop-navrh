@@ -279,7 +279,7 @@
         return volba === 'ok' ? 'ano' : volba;
     };
 
-    var obsahOdkazy = document.querySelectorAll('.obsah a');
+    var obsahOdkazy = document.querySelectorAll('.obsah-bok a');
     if (obsahOdkazy.length) {
         var obsahNadpisy = [];
         Array.prototype.forEach.call(document.querySelectorAll('.obsah-bok a'), function (odkaz) {
