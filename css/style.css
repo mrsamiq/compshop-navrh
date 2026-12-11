@@ -939,7 +939,7 @@ a.od-cena-suma:hover { text-decoration: underline; }
 .podstranka-text .obsah a.obsah-aktivny { font-weight: 700; }
 
 @media (min-width: 1181px) {
-    .podstranka-obsah.s-obsahom { grid-template-columns: 200px minmax(0, 1fr) 340px; gap: 48px; }
+    .podstranka-obsah.s-obsahom { max-width: calc(var(--wrap) + 40px); grid-template-columns: 200px minmax(0, 1fr) 340px; gap: 32px; }
     .obsah-bok { position: sticky; top: 100px; }
 }
 

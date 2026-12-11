@@ -344,7 +344,6 @@
                 cookie.hidden = true;
                 document.documentElement.classList.remove('cookie-otvorene');
                 if (volba === 'ano') {
-                    nacitajMeranie();
                     nacitajMapy();
                 }
             });
