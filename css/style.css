@@ -1134,7 +1134,8 @@ a.od-cena-suma:hover { text-decoration: underline; }
 .paticka-kontakt a { overflow-wrap: anywhere; }
 .paticka-kontakt b { display: block; color: #fff; }
 .paticka-kontakt small { display: block; font-size: 13px; }
-.paticka-partneri img { display: block; width: 62px; height: auto; }
+.paticka-loga { display: flex; align-items: center; gap: 44px; }
+.paticka-loga img { display: block; height: auto; }
 
 .paticka .paticka-spodok {
     display: flex;
