@@ -1119,30 +1119,30 @@ a.od-cena-suma:hover { text-decoration: underline; }
 
 .paticka-stlpce {
     display: grid;
-    grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+    grid-template-columns: 1.1fr 1fr 1fr 1.15fr;
     gap: 40px;
+    align-items: start;
     padding-top: 64px;
     padding-bottom: 48px;
 }
 
 .paticka a { text-decoration: none; }
 .paticka a:hover { color: #fff; text-decoration: underline; }
-.paticka h2 { margin: 0 0 16px; font-size: 15px; line-height: 20px; font-weight: 800; color: #fff; }
+.paticka h2 { margin: 0 0 18px; font-size: 16px; line-height: 22px; font-weight: 900; color: #fff; }
 .paticka ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
 
-.paticka-firma p { margin: 16px 0 0; max-width: 300px; }
-
-.paticka-kontakt li { display: flex; gap: 10px; align-items: flex-start; }
-.paticka-kontakt .ikona { width: 18px; height: 18px; margin-top: 2px; color: var(--zelena); }
-.paticka-kontakt b { display: block; font-size: 17px; color: #fff; }
+.paticka-kontakt a { overflow-wrap: anywhere; }
+.paticka-kontakt b { display: block; color: #fff; }
 .paticka-kontakt small { display: block; font-size: 13px; }
+.paticka-partneri img { display: block; width: 62px; height: auto; }
 
 .paticka .paticka-spodok {
     display: flex;
-    justify-content: space-between;
-    gap: 16px;
-    padding-top: 20px;
-    padding-bottom: 96px;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 24px;
+    padding-top: 24px;
+    padding-bottom: 32px;
     font-size: 14px;
     color: rgba(203, 219, 234, 0.75);
 }
@@ -1156,9 +1156,6 @@ a.od-cena-suma:hover { text-decoration: underline; }
     border-top: 1px solid #36444F;
 }
 
-@media (max-width: 1360px) {
-    .paticka .paticka-spodok { justify-content: center; gap: 32px; }
-}
 
 .podstranka-hlava { padding: 38px 0 42px; background: var(--gray); }
 .podstranka-hlava-dvojica { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 520px); gap: 32px 56px; align-items: center; }
@@ -1270,8 +1267,9 @@ a.od-cena-suma:hover { text-decoration: underline; }
     .linky .kontakt-linka + .kontakt-linka { margin: 0 24px; padding: 22px 0 28px; border-top: 1px solid rgba(255, 255, 255, 0.35); }
     .linky .kontakt-linka:first-child { padding-bottom: 24px; }
     .kontakt-pobocka { padding: 22px 24px; border-radius: 22px; }
-    .paticka-stlpce { grid-template-columns: 1fr; gap: 28px; padding-top: 44px; padding-bottom: 32px; }
-    .paticka .paticka-spodok { flex-direction: column; align-items: center; gap: 6px; text-align: center; }
+    .paticka-stlpce { grid-template-columns: minmax(0, 1fr) minmax(min-content, 1fr); gap: 32px 24px; padding-top: 44px; padding-bottom: 32px; }
+    .paticka-firma, .paticka-partneri { grid-column: 1 / -1; }
+    .paticka .paticka-spodok { flex-direction: column; align-items: flex-start; gap: 8px; padding-bottom: 96px; }
     .paticka-spodok::before { left: 16px; right: 16px; }
     .podstranka-hlava { padding: 28px 0; }
     .podstranka-hlava h1 { font-size: 34px; }
