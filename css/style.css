@@ -1131,6 +1131,8 @@ a.od-cena-suma:hover { text-decoration: underline; }
 .paticka h2 { margin: 0 0 18px; font-size: 16px; line-height: 22px; font-weight: 900; color: #fff; }
 .paticka ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
 
+.paticka-firma p { margin: 16px 0 0; max-width: 300px; }
+
 .paticka-kontakt a { overflow-wrap: anywhere; }
 .paticka-kontakt b { display: block; color: #fff; }
 .paticka-kontakt small { display: block; font-size: 13px; }
