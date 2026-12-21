@@ -771,7 +771,7 @@ main::after {
 .kontakt-linka p { margin: 8px 0 0; font-size: 15px; line-height: 22px; }
 .kontakt-poruchy { margin-top: 24px; padding-top: 22px; border-top: 1px solid rgba(255, 255, 255, 0.35); }
 .kontakt-poruchy .kontakt-telefon { font-size: clamp(26px, 2.2vw, 32px); }
-.kontakt-linka .btn { align-self: stretch; margin-top: 18px; padding: 13px 22px 11px; font-size: 16px; background: #fff; color: var(--zelena-tmava); }
+.kontakt-linka .btn { align-self: stretch; margin-top: 18px; padding: 13px 22px 11px; font-family: inherit; font-size: 16px; font-weight: 400; background: #fff; color: var(--zelena-tmava); }
 .kontakt-linka .btn:hover { background: var(--tint-zelena); }
 
 .kontakt-pobocka {
@@ -810,7 +810,7 @@ main::after {
 .kontakt-udaje .kontakt-pokrytie { display: flex; padding: 12px 20px 10px; font-size: 15px; color: #fff; }
 .kontakt-udaje .kontakt-pokrytie:hover { color: #fff; }
 .kontakt-udaje .kontakt-pokrytie .ikona { width: 18px; height: 18px; margin: -2px 0 0; vertical-align: 0; color: #fff; }
-.kontakt-navigacia { align-self: stretch; margin-top: auto; padding: 12px 20px 10px; font-size: 15px; }
+.kontakt-navigacia { align-self: stretch; margin-top: auto; padding: 12px 20px 10px; font-family: inherit; font-size: 15px; font-weight: 400; }
 .kontakt-navigacia .ikona { width: 18px; height: 18px; }
 
 .kontakty .kontakt-linka { justify-content: flex-start; }
