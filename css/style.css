@@ -556,6 +556,7 @@ html.menu-otvorene .hlavicka { border-bottom-color: transparent; background: #ff
 .mapa path { stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
 .mapa rect, .mapa circle { fill: var(--base); }
 .mapa circle { stroke: #fff; stroke-width: 2; vector-effect: non-scaling-stroke; }
+.mapa-stitok line { stroke: var(--base); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
 .mapa text { font-family: var(--pismo-nadpisy); font-weight: 900; text-anchor: middle; fill: #fff; }
 .mapa-krajina { fill: #fff; stroke: #D3DBE4; stroke-width: 2; }
 .mapa-kraje, .mapa-okresy, .mapa-vnutorne { fill: none; stroke: #D3DBE4; stroke-width: 1.5; pointer-events: none; }
