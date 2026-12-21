@@ -642,17 +642,30 @@ main::after {
     main::before, main::after { display: none; }
 }
 
-.otazky { display: grid; gap: 12px; }
-.otazka { border: 1px solid var(--border); border-radius: 16px; background: #fff; }
+.otazky-mriezka { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 9fr); gap: 64px; align-items: start; }
+.otazky-hlava h2 { margin: 0; }
+.otazky-uvod { margin: 20px 0 0; font-size: clamp(15.5px, 14.4px + 0.25vw, 18px); line-height: 1.45; color: #5E6670; }
+.otazky-kontakty { display: flex; flex-direction: column; gap: 18px; margin: 28px 0 0; padding: 0; list-style: none; }
+.otazky-kontakty li { display: flex; align-items: center; gap: 14px; }
+.otazky-kontakt-ikona { display: flex; flex: none; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 50%; background: var(--base); color: #fff; }
+.otazky-kontakt-ikona .ikona { width: 17px; height: 17px; stroke-width: 3; }
+.otazky-kontakty a { font-size: clamp(15.5px, 14.4px + 0.25vw, 18px); line-height: 1.4; color: var(--base); text-decoration: underline; text-decoration-color: rgba(45, 66, 85, 0.35); text-underline-offset: 4px; transition: color 0.2s ease, text-decoration-color 0.2s ease; }
+.otazky-kontakty a:hover { color: var(--zelena-tmava); text-decoration-color: currentColor; }
+.otazky { display: flex; flex-direction: column; }
+.otazka { border-bottom: 1px solid var(--border); }
 
 .otazka summary {
     display: flex;
     align-items: center;
-    gap: 16px;
-    padding: 18px 22px 18px 10px;
-    font-size: 17px;
-    line-height: 24px;
-    font-weight: 600;
+    justify-content: space-between;
+    gap: 24px;
+    box-sizing: border-box;
+    min-height: 68px;
+    padding: 18px 0;
+    font-family: 'flexo', 'Figtree', system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.35;
+    font-weight: 700;
     color: var(--base);
     cursor: pointer;
     list-style: none;
@@ -660,52 +673,11 @@ main::after {
 
 .otazka summary::-webkit-details-marker { display: none; }
 .otazka-text { flex: 1; }
-
-.otazka-ikona {
-    display: flex;
-    flex: none;
-    align-self: flex-start;
-    align-items: center;
-    justify-content: center;
-    width: 40px;
-    height: 40px;
-    margin: -8px 0;
-    border-radius: 50%;
-    --ikona-rgb: 195, 0, 158;
-}
-
-.otazka-ikona .ikona { width: 22px; height: 22px; }
-.otazka:nth-child(4n+2) .otazka-ikona { --ikona-rgb: 0, 169, 224; }
-.otazka:nth-child(4n+3) .otazka-ikona { --ikona-rgb: 122, 184, 0; }
-.otazka:nth-child(4n) .otazka-ikona { --ikona-rgb: 33, 60, 146; }
-
-.otazka summary::after {
-    content: '';
-    flex: none;
-    width: 9px;
-    height: 9px;
-    margin-top: -4px;
-    border-right: 2px solid var(--zelena);
-    border-bottom: 2px solid var(--zelena);
-    transform: rotate(45deg);
-    transition: transform 0.25s ease, margin-top 0.25s ease;
-}
-
-.otazka[open] summary::after { margin-top: 4px; transform: rotate(-135deg); }
-.otazka[open] p { animation: odpoved 0.3s ease; }
-.otazka.hybe { overflow: hidden; }
-.otazka.zatvara p { animation: odpoved-zatvor 0.25s ease forwards; }
-.otazka.zatvara summary::after { margin-top: -4px; transform: rotate(45deg); }
-
-@keyframes odpoved {
-    from { opacity: 0; transform: translateY(-6px); }
-}
-
-@keyframes odpoved-zatvor {
-    to { opacity: 0; transform: translateY(-6px); }
-}
-.otazka p { margin: 0; padding: 0 22px 20px 66px; font-size: 16px; line-height: 25px; }
-.otazka a { color: var(--zelena); font-weight: 600; }
+.otazka-plus { flex: none; width: 22px; height: 22px; fill: none; stroke: var(--zelena-tmava); stroke-width: 2; stroke-linecap: round; transition: transform 0.25s; }
+.otazka[open] .otazka-plus { transform: rotate(45deg); }
+.otazka.sa-zatvara .otazka-plus { transform: none; }
+.otazka p { margin: 0; padding: 0 48px 22px 0; font-size: 15px; line-height: 1.6; color: #5E6670; }
+.otazka a { color: var(--zelena-tmava); font-weight: 600; }
 
 .dokumenty {
     display: grid;
@@ -1307,38 +1279,32 @@ html.cookie-otvorene .na-vrch { display: none; }
 .cookie {
     position: fixed;
     z-index: 42;
-    left: 20px;
-    bottom: 20px;
-    width: 340px;
-    padding: 16px 18px 18px;
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    background: #fff;
-    color: var(--base);
-    box-shadow: 0 14px 32px rgba(45, 66, 85, 0.14);
-}
-
-.cookie-hlava { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
-
-.cookie-znak {
+    right: 0;
+    bottom: 0;
+    left: 0;
     display: grid;
-    place-items: center;
-    flex: none;
-    width: 36px;
-    height: 36px;
-    border-radius: 11px;
-    background: var(--tint-zelena);
-    color: var(--zelena-tmava);
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: "hlava tlacidla" "text tlacidla";
+    align-items: center;
+    gap: 0 32px;
+    padding: 16px max(32px, calc((100% - 1192px) / 2));
+    border-top: 1px solid #EDEDF3;
+    background: #fff;
+    color: #5E6670;
+    box-shadow: 0 -8px 24px rgba(45, 66, 85, 0.08);
 }
 
-.cookie-znak .ikona { width: 20px; height: 20px; }
-.cookie strong { font-family: var(--pismo-nadpisy); font-size: 16px; line-height: 22px; font-weight: 800; }
-.cookie p { margin: 0; font-size: 14px; line-height: 21px; }
-.cookie a { color: var(--zelena-tmava); font-weight: 700; }
-.cookie-tlacidla { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 14px; }
-.cookie-tlacidla .btn { padding: 11px 16px 9px; font-size: 15px; line-height: 20px; }
-.cookie-suhlas { background: var(--zelena); color: #fff; }
-.cookie-suhlas:hover { background: var(--zelena-tmava); }
+.cookie[hidden] { display: none; }
+.cookie-hlava { grid-area: hlava; padding-top: 2px; }
+.cookie-znak { display: none; }
+.cookie strong { font-family: 'flexo', 'Figtree', system-ui, sans-serif; font-size: 14px; line-height: 22px; font-weight: 700; color: var(--base); }
+.cookie p { grid-area: text; margin: 0; font-size: 14px; line-height: 22px; }
+.cookie a { color: var(--base); font-weight: 400; text-decoration: underline; text-decoration-color: rgba(45, 66, 85, 0.35); text-underline-offset: 4px; transition: color 0.2s ease, text-decoration-color 0.2s ease; }
+.cookie a:hover { color: var(--zelena-tmava); text-decoration-color: currentColor; }
+.cookie-tlacidla { grid-area: tlacidla; display: flex; gap: 12px; }
+.cookie-tlacidla .btn { height: 44px; padding: 3px 22px 0; border: 1.5px solid var(--base); border-radius: 999px; background: var(--base); font-size: 14px; line-height: 20px; color: #fff; white-space: nowrap; }
+.cookie-tlacidla .btn:hover { border-color: #1F2F3D; background: #1F2F3D; color: #fff; }
+.cookie-suhlas { order: 2; }
 
 
 .na-vrch .ikona { width: 24px; height: 24px; stroke-width: 2.5; }
@@ -1389,12 +1355,25 @@ html.cookie-otvorene .na-vrch { display: none; }
     .kopirovat-vsetko { width: 100%; }
 }
 
+@media (max-width: 1024px) {
+    .otazky-mriezka { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+}
+
+@media (max-width: 900px) {
+    .cookie { grid-template-columns: minmax(0, 1fr); grid-template-areas: "hlava" "text" "tlacidla"; }
+    .cookie-tlacidla { margin-top: 14px; }
+    .cookie-tlacidla .btn { flex: 1; padding-right: 12px; padding-left: 12px; }
+}
+
+@media (max-width: 768px) {
+    .otazka summary { min-height: 60px; padding: 16px 0; font-size: 15px; }
+    .otazka p { padding: 0 0 18px; }
+}
+
 @media (max-width: 600px) {
+    .cookie { padding: 14px 16px 16px; }
     .panel { padding: 22px 20px; border-radius: 22px; }
     .predajne .kontakt-pobocka { padding: 22px 20px; border-radius: 22px; }
-    .cookie { left: 16px; right: 16px; bottom: 88px; width: auto; }
-    .otazka summary { gap: 14px; padding: 16px 18px 16px 8px; }
-    .otazka p { padding: 0 18px 18px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1402,8 +1381,9 @@ html.cookie-otvorene .na-vrch { display: none; }
     .na-vrch { transition: none; }
     .dlazdica { transition: none; }
     .dlazdica:hover { transform: none; }
-    .otazka summary::after { transition: none; }
-    .otazka[open] p { animation: none; }
+    .otazka-plus { transition: none; }
     .menu-ciary span { transition: none; }
     .menu, .menu.je-otvorene, .menu > * { transition: none; }
 }
+
+#internet .dvojica-obrazok img { mix-blend-mode: multiply; }

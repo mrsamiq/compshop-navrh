@@ -356,30 +356,69 @@
         }
     }
 
-    var pokojnyPohyb = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
-    Array.prototype.forEach.call(document.querySelectorAll('.otazka'), function (otazka) {
-        var suhrn = otazka.querySelector('summary');
-        suhrn.addEventListener('click', function (e) {
-            if ((pokojnyPohyb && pokojnyPohyb.matches) || !otazka.animate) { return; }
-            e.preventDefault();
-            if (otazka.classList.contains('hybe')) { return; }
-            var okraj = otazka.offsetHeight - otazka.clientHeight;
-            var odVysky = otazka.offsetHeight;
-            var zatvorit = otazka.open;
-            otazka.classList.add('hybe');
-            if (zatvorit) {
-                otazka.classList.add('zatvara');
-            } else {
-                otazka.open = true;
+    var otazkaPohyb = function (polozka, otvorena, prepni) {
+        var pohyb = polozka.pohybOtazky;
+        if (pohyb) {
+            pohyb.otvorit = !pohyb.otvorit;
+            polozka.classList.toggle('sa-zatvara', !pohyb.otvorit);
+            pohyb.animacie.forEach(function (animacia) { animacia.reverse(); });
+            return;
+        }
+        var otvorit = !otvorena;
+        if (!polozka.animate || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            prepni(otvorit);
+            return;
+        }
+        var podnou = [];
+        for (var uroven = polozka; uroven && uroven !== document.body; uroven = uroven.parentElement) {
+            for (var dalsi = uroven.nextElementSibling; dalsi; dalsi = dalsi.nextElementSibling) {
+                if (dalsi.offsetHeight && getComputedStyle(dalsi).position !== 'fixed') { podnou.push(dalsi); }
             }
-            var doVysky = zatvorit ? suhrn.offsetHeight + okraj : otazka.offsetHeight;
-            var pohyb = otazka.animate([{ height: odVysky + 'px' }, { height: doVysky + 'px' }], { duration: 300, easing: 'ease' });
-            pohyb.onfinish = function () {
-                if (zatvorit) {
-                    otazka.open = false;
-                }
-                otazka.classList.remove('hybe', 'zatvara');
-            };
+        }
+        var zmeraj = function () {
+            return { vyska: polozka.offsetHeight, vrchy: podnou.map(function (prvok) { return prvok.getBoundingClientRect().top + window.scrollY; }) };
+        };
+        var posunStranky = window.scrollY;
+        prepni(false);
+        var zatvorena = zmeraj();
+        prepni(true);
+        var otvorenaStav = zmeraj();
+        if (window.scrollY !== posunStranky) { window.scrollTo({ top: posunStranky, behavior: 'instant' }); }
+        var rozdiel = otvorenaStav.vyska - zatvorena.vyska;
+        var volby = { duration: 300, easing: 'cubic-bezier(0.2, 0.7, 0.2, 1)', fill: 'both' };
+        var styl = getComputedStyle(polozka);
+        var hrubka = parseFloat(styl.borderBottomWidth) || 0;
+        var ciara = document.createElement('span');
+        ciara.style.cssText = 'position:absolute;right:0;bottom:-' + hrubka + 'px;left:0;height:' + hrubka + 'px;background:' + styl.borderBottomColor;
+        polozka.style.position = 'relative';
+        polozka.style.borderBottomColor = 'transparent';
+        pohyb = { otvorit: otvorit, animacie: [] };
+        pohyb.animacie.push(polozka.lastElementChild.animate([{ clipPath: 'inset(0 0 ' + rozdiel + 'px 0)' }, { clipPath: 'inset(0 0 0px 0)' }], volby));
+        polozka.appendChild(ciara);
+        pohyb.animacie.push(ciara.animate([{ transform: 'translateY(-' + rozdiel + 'px)' }, { transform: 'translateY(0px)' }], volby));
+        podnou.forEach(function (prvok, poradie) {
+            var posun = zatvorena.vrchy[poradie] - otvorenaStav.vrchy[poradie];
+            if (!posun || zatvorena.vrchy[poradie] - posunStranky > window.innerHeight) { return; }
+            pohyb.animacie.push(prvok.animate([{ transform: 'translateY(' + posun + 'px)' }, { transform: 'translateY(0px)' }], volby));
         });
+        if (!otvorit) { pohyb.animacie.forEach(function (animacia) { animacia.reverse(); }); }
+        polozka.classList.toggle('sa-zatvara', !otvorit);
+        polozka.pohybOtazky = pohyb;
+        pohyb.animacie[0].onfinish = function () {
+            polozka.pohybOtazky = null;
+            prepni(pohyb.otvorit);
+            polozka.classList.remove('sa-zatvara');
+            polozka.style.position = '';
+            polozka.style.borderBottomColor = '';
+            ciara.remove();
+            pohyb.animacie.forEach(function (animacia) { animacia.cancel(); });
+        };
+    };
+    document.addEventListener('click', function (e) {
+        var hlavicka = e.target.closest('.otazka > summary');
+        if (!hlavicka) { return; }
+        e.preventDefault();
+        var polozka = hlavicka.parentNode;
+        otazkaPohyb(polozka, polozka.open, function (stav) { polozka.open = stav; });
     });
 }());
