@@ -521,6 +521,20 @@
     });
     if (volbaCookie() === 'ano') { nacitajMapy(); }
 
+    var meranie = document.querySelector('.meranie[data-src]');
+    var nacitajMeranie = function () {
+        if (!meranie || meranie.querySelector('iframe')) { return; }
+        var ramec = document.createElement('iframe');
+        ramec.src = meranie.getAttribute('data-src');
+        ramec.title = 'Meranie rýchlosti internetu';
+        meranie.innerHTML = '';
+        meranie.appendChild(ramec);
+    };
+    if (meranie) {
+        meranie.querySelector('.meranie-spustit').addEventListener('click', nacitajMeranie);
+        if (volbaCookie() === 'ano') { nacitajMeranie(); }
+    }
+
     var cookie = document.querySelector('.cookie');
     if (cookie) {
         var ukazCookie = function () {
@@ -539,6 +553,7 @@
                 document.documentElement.classList.remove('cookie-otvorene');
                 if (volba === 'ano') {
                     nacitajMapy();
+                    nacitajMeranie();
                 }
             });
         });
