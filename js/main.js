@@ -432,13 +432,17 @@
             });
         }
 
+        var prvaOblast = oblasti[0].getAttribute('data-oblast');
+
         document.addEventListener('keydown', function (e) {
-            if (e.key === 'Escape' && vybrana) { vyber(''); }
+            if (e.key === 'Escape' && vybrana && !mobil.matches) { vyber(''); }
         });
 
         window.addEventListener('resize', function () {
             ukazTlacidloObci();
-            if (okno.clientWidth !== sirkaOkna) {
+            if (mobil.matches && !vybrana) {
+                vyber(prvaOblast, true);
+            } else if (okno.clientWidth !== sirkaOkna) {
                 sirkaOkna = okno.clientWidth;
                 posun(pohlad(vybrana), true);
             }
@@ -454,6 +458,8 @@
         var hladana = /[?&]oblast=([a-z-]+)/.exec(window.location.search);
         if (hladana && oblastPodla(hladana[1])) {
             vyber(hladana[1], true);
+        } else if (mobil.matches) {
+            vyber(prvaOblast, true);
         }
     }
 
