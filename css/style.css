@@ -1135,7 +1135,7 @@ a.od-cena-suma:hover { text-decoration: underline; }
     align-items: center;
     gap: 8px 24px;
     padding-top: 24px;
-    padding-bottom: 32px;
+    padding-bottom: 96px;
     font-size: 14px;
     color: rgba(203, 219, 234, 0.75);
 }
@@ -1267,7 +1267,7 @@ a.od-cena-suma:hover { text-decoration: underline; }
     .kontakt-pobocka { padding: 22px 24px; border-radius: 22px; }
     .paticka-stlpce { grid-template-columns: minmax(0, 1fr) minmax(min-content, 1fr); gap: 32px 24px; padding-top: 44px; padding-bottom: 32px; }
     .paticka-firma, .paticka-partneri { grid-column: 1 / -1; }
-    .paticka .paticka-spodok { flex-direction: column; align-items: flex-start; gap: 8px; padding-bottom: 96px; }
+    .paticka .paticka-spodok { flex-direction: column; align-items: flex-start; gap: 8px; }
     .paticka-spodok::before { left: 16px; right: 16px; }
     .podstranka-hlava { padding: 28px 0; }
     .podstranka-hlava h1 { font-size: 34px; }
