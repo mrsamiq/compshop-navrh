@@ -199,10 +199,10 @@ html.menu-otvorene .hlavicka { border-bottom-color: transparent; background: #ff
     padding: 16px 30px 14px;
     border: 0;
     border-radius: 100px;
-    font-family: var(--pismo-nadpisy);
+    font-family: 'flexo', 'Figtree', system-ui, sans-serif;
     font-size: 17px;
     line-height: 24px;
-    font-weight: 700;
+    font-weight: 400;
     text-decoration: none;
     cursor: pointer;
 }
@@ -212,7 +212,6 @@ html.menu-otvorene .hlavicka { border-bottom-color: transparent; background: #ff
     border: 1.5px solid var(--border);
     background: #fff;
     font-size: 15px;
-    font-weight: 600;
     color: var(--base);
 }
 
@@ -225,7 +224,7 @@ html.menu-otvorene .hlavicka { border-bottom-color: transparent; background: #ff
 .btn-ruzove:hover { background: #A60086; }
 .btn-modre { background: var(--blue); color: #fff; }
 .btn-modre:hover { background: #0090BE; }
-.menu .btn-zelene { padding: 10px 20px; border: 1.5px solid var(--base); background: #fff; color: var(--base); font-family: 'flexo', 'Figtree', sans-serif; font-size: 15px; font-weight: 700; }
+.menu .btn-zelene { padding: 10px 20px; border: 1.5px solid var(--base); background: #fff; color: var(--base); font-family: 'flexo', 'Figtree', sans-serif; font-size: 15px; }
 .menu .btn-zelene:hover { border-color: var(--zelena); background: #fff; color: var(--zelena-tmava); }
 
 .menu-skupina { position: relative; }
@@ -381,10 +380,9 @@ html.menu-otvorene .hlavicka { border-bottom-color: transparent; background: #ff
     padding: 12px 20px 10px;
     border-radius: 100px;
     background: #fff;
-    font-family: var(--pismo-nadpisy);
+    font-family: 'flexo', 'Figtree', system-ui, sans-serif;
     font-size: 16px;
     line-height: 22px;
-    font-weight: 700;
     white-space: nowrap;
 }
 
@@ -503,7 +501,6 @@ html.menu-otvorene .hlavicka { border-bottom-color: transparent; background: #ff
     background: #fff;
     font-family: 'flexo', 'Figtree', sans-serif;
     font-size: 15px;
-    font-weight: 700;
     line-height: 20px;
     color: var(--base);
     cursor: pointer;
@@ -771,7 +768,7 @@ main::after {
 .kontakt-linka p { margin: 8px 0 0; font-size: 15px; line-height: 22px; }
 .kontakt-poruchy { margin-top: 24px; padding-top: 22px; border-top: 1px solid rgba(255, 255, 255, 0.35); }
 .kontakt-poruchy .kontakt-telefon { font-size: clamp(26px, 2.2vw, 32px); }
-.kontakt-linka .btn { align-self: stretch; margin-top: 18px; padding: 13px 22px 11px; font-family: inherit; font-size: 16px; font-weight: 400; background: #fff; color: var(--zelena-tmava); }
+.kontakt-linka .btn { align-self: stretch; margin-top: 18px; padding: 13px 22px 11px; font-size: 16px; background: #fff; color: var(--zelena-tmava); }
 .kontakt-linka .btn:hover { background: var(--tint-zelena); }
 
 .kontakt-pobocka {
@@ -810,7 +807,7 @@ main::after {
 .kontakt-udaje .kontakt-pokrytie { display: flex; padding: 12px 20px 10px; font-size: 15px; color: #fff; }
 .kontakt-udaje .kontakt-pokrytie:hover { color: #fff; }
 .kontakt-udaje .kontakt-pokrytie .ikona { width: 18px; height: 18px; margin: -2px 0 0; vertical-align: 0; color: #fff; }
-.kontakt-navigacia { align-self: stretch; margin-top: auto; padding: 12px 20px 10px; font-family: inherit; font-size: 15px; font-weight: 400; }
+.kontakt-navigacia { align-self: stretch; margin-top: auto; padding: 12px 20px 10px; font-size: 15px; }
 .kontakt-navigacia .ikona { width: 18px; height: 18px; }
 
 .kontakty .kontakt-linka { justify-content: flex-start; }
@@ -1197,8 +1194,8 @@ a.od-cena-suma:hover { text-decoration: underline; }
     }
     .menu.je-otvorene { visibility: visible; opacity: 1; }
     .menu > a:not(.btn) { margin-bottom: 4px; padding: 11px 4px; border-bottom: 1px solid #F1F5F9; line-height: 25px; }
-    .menu .btn { flex: none; height: 48px; margin-top: 10px; padding: 3px 20px 0; border: 1.5px solid var(--base); border-radius: 100px; background: #fff; font-family: var(--pismo-nadpisy); font-size: 16px; line-height: 24px; color: var(--base); }
-    .menu .btn-zelene { margin-top: 24px; font-family: var(--pismo-nadpisy); font-size: 16px; }
+    .menu .btn { flex: none; height: 48px; margin-top: 10px; padding: 3px 20px 0; border: 1.5px solid var(--base); border-radius: 100px; background: #fff; font-size: 16px; line-height: 24px; color: var(--base); }
+    .menu .btn-zelene { margin-top: 24px; font-size: 16px; }
     .menu .btn:hover { border-color: var(--zelena); background: #fff; color: var(--zelena-tmava); }
     .menu .btn .ikona { width: 18px; height: 18px; margin: -3px 0 0; }
     .menu-kontakt { display: flex; }
