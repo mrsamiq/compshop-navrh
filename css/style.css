@@ -598,7 +598,6 @@ html.menu-otvorene .hlavicka { border-bottom-color: transparent; background: #ff
     .pokrytie-prepinac button[data-oblast=""] { display: none; }
     .pokrytie-prepinac button { padding: 10px 14px 8px; font-size: 14px; }
 }
-}
 
 .sekcia h2 {
     font-size: clamp(30px, 3.2vw, 40px);
